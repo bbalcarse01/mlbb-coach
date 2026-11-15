@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-11-15T04:55:13Z",
+ "source": "mlbbhub.com, mobilelegends.com",
+ "files": {
+  "heroes.json": {
+   "sha256": "a2268a7288b22d16c446b108a933f2e30a3104b4d653b9dc88147e8804a937da",
+   "bytes": 50732
+  },
+  "stats_glory.json": {
+   "sha256": "ef82f5c522ec79b9991b3d58b7dacc756f2da40d20a14b50fa4e51f8a616bef0",
+   "bytes": 16965
+  },
+  "matchups.json": {
+   "sha256": "cc1f046e5bd242ff5103773f909b5309120d3a09bfffa8be4f05f72c28be60e6",
+   "bytes": 136740
+  },
+  "builds.json": {
+   "sha256": "0e56a36139efb49b66cba9cffa8ae4bcb07ad102c125e7ebc881b947f82a90df",
+   "bytes": 496285
+  },
+  "role_pools.json": {
+   "sha256": "54b353cdba573d4aa5c58b747680c84569bdcc223879a248554719170c71aa95",
+   "bytes": 2949
+  },
+  "synergy.json": {
+   "sha256": "b3f8058c040d495d8f7398bb77385622c86e7b5918c863406dbd9d8771faa44a",
+   "bytes": 68507
+  }
+ },
+ "warnings": [
+  "133 hero builds are flagged stale by the source (older than current patch)"
+ ]
+}

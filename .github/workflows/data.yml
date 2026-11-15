@@ -1,0 +1,97 @@
+name: Daily data refresh
+
+on:
+  schedule:
+    - cron: "0 18 * * *"      # 18:00 UTC = 02:00 Manila
+  workflow_dispatch:
+    inputs:
+      builds:
+        description: "Builds refresh: auto (weekly), force, skip"
+        default: auto
+        type: choice
+        options: [auto, force, skip]
+  push:
+    branches: [main]
+    paths: ["data-pipeline/**", "app/core/**", ".github/workflows/data.yml"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  recommender-tests:
+    # Pure-Kotlin recommender tests against the current /data (no Android SDK needed).
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Kotlin unit tests
+        run: bash ./gradlew -PcoreOnly :core:test --console=plain
+
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: data-pipeline
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: data-pipeline/pyproject.toml
+
+      - name: Install
+        run: |
+          pip install -e ".[dev]"
+          python -m playwright install --with-deps chromium
+
+      - name: Unit tests (offline)
+        run: pytest -q
+
+      - name: Fetch, validate and write data
+        # Code pushes only run tests; data is refreshed on schedule or manual runs.
+        if: github.event_name != 'push'
+        run: python -m mlbb_pipeline.build --builds "${{ inputs.builds || 'auto' }}"
+
+      - name: Commit if data changed
+        if: github.event_name != 'push'
+        working-directory: .
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "No data changes."
+            exit 0
+          fi
+          git config user.name  "mlbb-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "data: Glory+ refresh $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Open an issue on failure
+        if: failure() && github.event_name != 'push'
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create data-pipeline --color B60205 --description "Daily data refresh failed" 2>/dev/null || true
+          existing=$(gh issue list --label data-pipeline --state open --json number --jq '.[0].number')
+          body="The daily data refresh failed on $(date -u +%Y-%m-%d). Previous data files were kept.
+
+          Log: $RUN_URL"
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "Data refresh failed" --label data-pipeline --body "$body"
+          fi

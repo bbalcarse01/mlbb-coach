@@ -1,0 +1,21 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data-pipeline/debug/
+# OS
+.DS_Store
+Thumbs.db
+*.egg-info/

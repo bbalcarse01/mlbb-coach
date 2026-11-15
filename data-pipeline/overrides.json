@@ -1,0 +1,10 @@
+{
+  "_comment": "Hand corrections, keyed by hero slug. damage_type: physical | magic | mixed. Edit freely; the pipeline applies these after its own rules.",
+  "damage_type": {
+    "estes": "magic", "rafaela": "magic", "angela": "magic", "diggie": "magic", "floryn": "magic",
+    "mathilda": "magic", "kaja": "magic", "faramis": "magic", "carmilla": "magic", "johnson": "magic",
+    "gloo": "magic", "atlas": "magic", "hylos": "magic", "uranus": "magic", "silvanna": "magic",
+    "guinevere": "magic", "aamon": "magic", "gusion": "magic", "joy": "magic", "esmeralda": "magic"
+  },
+  "extra_lanes": {}
+}

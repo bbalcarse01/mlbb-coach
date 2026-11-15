@@ -1,0 +1,9790 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-11-15T04:55:13Z",
+ "source": "mobilelegends.com",
+ "bracket": "Mythical Glory+",
+ "period_days": 7,
+ "semantics": "delta = change in hero_id's win rate when facing vs_hero_id. Positive = hero_id is favoured (it counters vs_hero_id). Sparse: only each hero's top/bottom 5.",
+ "matchups": [
+  {
+   "hero_id": 1,
+   "vs_hero_id": 3,
+   "delta": -0.034174
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 31,
+   "delta": -0.017329
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 41,
+   "delta": 0.017482
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 43,
+   "delta": -0.018807
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 70,
+   "delta": 0.023909
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 72,
+   "delta": 0.018003
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 80,
+   "delta": -0.020629
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 98,
+   "delta": 0.018585
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 105,
+   "delta": 0.01758
+  },
+  {
+   "hero_id": 1,
+   "vs_hero_id": 130,
+   "delta": -0.018027
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 3,
+   "delta": -0.038252
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 6,
+   "delta": -0.02292
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 15,
+   "delta": -0.022818
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 34,
+   "delta": 0.036358
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 40,
+   "delta": 0.025894
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 48,
+   "delta": 0.035431
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 55,
+   "delta": 0.032473
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 57,
+   "delta": 0.033603
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 61,
+   "delta": 0.017235
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 65,
+   "delta": 0.024764
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 83,
+   "delta": 0.035206
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 99,
+   "delta": -0.028902
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 106,
+   "delta": -0.034683
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 123,
+   "delta": 0.045496
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 124,
+   "delta": -0.027991
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 127,
+   "delta": -0.032044
+  },
+  {
+   "hero_id": 2,
+   "vs_hero_id": 128,
+   "delta": -0.019685
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 1,
+   "delta": 0.034174
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 2,
+   "delta": 0.038252
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 8,
+   "delta": 0.034359
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 9,
+   "delta": 0.022279
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 24,
+   "delta": -0.032116
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 32,
+   "delta": 0.024617
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 49,
+   "delta": 0.025096
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 50,
+   "delta": 0.023884
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 58,
+   "delta": 0.028923
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 60,
+   "delta": 0.029798
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 66,
+   "delta": 0.020508
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 67,
+   "delta": 0.042385
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 68,
+   "delta": -0.022763
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 69,
+   "delta": 0.028127
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 84,
+   "delta": -0.027443
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 87,
+   "delta": 0.038224
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 88,
+   "delta": 0.02417
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 101,
+   "delta": -0.024454
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 117,
+   "delta": 0.027697
+  },
+  {
+   "hero_id": 3,
+   "vs_hero_id": 122,
+   "delta": -0.029754
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 6,
+   "delta": -0.033755
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 9,
+   "delta": -0.028909
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 13,
+   "delta": -0.018112
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 19,
+   "delta": -0.025105
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 25,
+   "delta": -0.017888
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 32,
+   "delta": -0.029351
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 34,
+   "delta": 0.045944
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 38,
+   "delta": -0.03008
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 40,
+   "delta": 0.038077
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 42,
+   "delta": 0.025911
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 44,
+   "delta": -0.025374
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 48,
+   "delta": 0.037563
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 50,
+   "delta": -0.031786
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 55,
+   "delta": 0.043725
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 57,
+   "delta": 0.039057
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 58,
+   "delta": -0.01825
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 71,
+   "delta": 0.0254
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 72,
+   "delta": 0.027834
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 75,
+   "delta": -0.023439
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 76,
+   "delta": -0.039377
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 78,
+   "delta": -0.034221
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 85,
+   "delta": 0.02795
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 87,
+   "delta": 0.036737
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 93,
+   "delta": -0.029483
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 94,
+   "delta": -0.029061
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 99,
+   "delta": -0.034682
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 101,
+   "delta": 0.029096
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 106,
+   "delta": -0.03549
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 107,
+   "delta": 0.020938
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 108,
+   "delta": -0.031694
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 111,
+   "delta": 0.040223
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 112,
+   "delta": 0.043977
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 116,
+   "delta": 0.024575
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 123,
+   "delta": 0.032057
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 124,
+   "delta": -0.043303
+  },
+  {
+   "hero_id": 4,
+   "vs_hero_id": 131,
+   "delta": -0.018175
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 7,
+   "delta": -0.025865
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 9,
+   "delta": 0.01585
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 20,
+   "delta": -0.036779
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 34,
+   "delta": -0.019899
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 46,
+   "delta": -0.031815
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 49,
+   "delta": 0.019726
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 90,
+   "delta": -0.021313
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 93,
+   "delta": 0.016209
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 94,
+   "delta": 0.015727
+  },
+  {
+   "hero_id": 5,
+   "vs_hero_id": 104,
+   "delta": 0.026663
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 2,
+   "delta": 0.02292
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 4,
+   "delta": 0.033755
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 7,
+   "delta": -0.024872
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 10,
+   "delta": -0.021889
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 16,
+   "delta": -0.028763
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 20,
+   "delta": -0.029639
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 34,
+   "delta": -0.022829
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 37,
+   "delta": 0.018593
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 53,
+   "delta": -0.025767
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 83,
+   "delta": 0.029054
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 108,
+   "delta": 0.026099
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 116,
+   "delta": -0.016491
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 128,
+   "delta": -0.017373
+  },
+  {
+   "hero_id": 6,
+   "vs_hero_id": 129,
+   "delta": 0.024722
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 5,
+   "delta": 0.025865
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 6,
+   "delta": 0.024872
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 9,
+   "delta": 0.028638
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 24,
+   "delta": -0.042562
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 27,
+   "delta": -0.031651
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 33,
+   "delta": -0.029056
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 47,
+   "delta": -0.022355
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 51,
+   "delta": -0.025459
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 58,
+   "delta": 0.018017
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 72,
+   "delta": 0.030962
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 73,
+   "delta": -0.029306
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 78,
+   "delta": 0.036613
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 99,
+   "delta": 0.032007
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 106,
+   "delta": 0.037279
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 114,
+   "delta": 0.026436
+  },
+  {
+   "hero_id": 7,
+   "vs_hero_id": 117,
+   "delta": 0.03991
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 3,
+   "delta": -0.034359
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 12,
+   "delta": -0.024907
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 13,
+   "delta": 0.029057
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 16,
+   "delta": -0.032421
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 24,
+   "delta": -0.059079
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 30,
+   "delta": -0.022756
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 31,
+   "delta": -0.022863
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 51,
+   "delta": -0.040394
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 60,
+   "delta": -0.029851
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 64,
+   "delta": -0.030423
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 68,
+   "delta": 0.02725
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 71,
+   "delta": -0.038278
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 73,
+   "delta": 0.020371
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 74,
+   "delta": -0.03096
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 76,
+   "delta": 0.022002
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 77,
+   "delta": -0.029692
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 79,
+   "delta": 0.050847
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 84,
+   "delta": -0.036133
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 90,
+   "delta": -0.035465
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 100,
+   "delta": 0.037058
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 103,
+   "delta": 0.025775
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 104,
+   "delta": 0.03019
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 107,
+   "delta": -0.023868
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 111,
+   "delta": -0.027713
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 131,
+   "delta": 0.020851
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 132,
+   "delta": -0.036132
+  },
+  {
+   "hero_id": 8,
+   "vs_hero_id": 133,
+   "delta": 0.026544
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 3,
+   "delta": -0.022279
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 4,
+   "delta": 0.028909
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 5,
+   "delta": -0.01585
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 7,
+   "delta": -0.028638
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 33,
+   "delta": 0.023836
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 60,
+   "delta": 0.027191
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 62,
+   "delta": 0.025188
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 73,
+   "delta": -0.020431
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 79,
+   "delta": -0.020105
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 80,
+   "delta": -0.022256
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 81,
+   "delta": 0.02964
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 91,
+   "delta": 0.021394
+  },
+  {
+   "hero_id": 9,
+   "vs_hero_id": 117,
+   "delta": -0.020574
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 6,
+   "delta": 0.021889
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 17,
+   "delta": -0.032559
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 22,
+   "delta": -0.021489
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 27,
+   "delta": 0.02532
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 32,
+   "delta": 0.024018
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 55,
+   "delta": -0.033177
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 69,
+   "delta": 0.031212
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 94,
+   "delta": 0.024285
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 110,
+   "delta": -0.022519
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 112,
+   "delta": -0.032509
+  },
+  {
+   "hero_id": 10,
+   "vs_hero_id": 113,
+   "delta": -0.026319
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 20,
+   "delta": 0.048275
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 43,
+   "delta": 0.020893
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 46,
+   "delta": -0.026634
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 51,
+   "delta": 0.025047
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 78,
+   "delta": -0.024065
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 87,
+   "delta": -0.033855
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 106,
+   "delta": -0.042668
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 119,
+   "delta": 0.01927
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 122,
+   "delta": 0.020105
+  },
+  {
+   "hero_id": 11,
+   "vs_hero_id": 124,
+   "delta": -0.027198
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 8,
+   "delta": 0.024907
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 13,
+   "delta": 0.014829
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 17,
+   "delta": -0.029199
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 20,
+   "delta": 0.051639
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 53,
+   "delta": 0.034826
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 84,
+   "delta": -0.029206
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 88,
+   "delta": -0.02364
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 89,
+   "delta": -0.024499
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 109,
+   "delta": 0.028021
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 118,
+   "delta": -0.022765
+  },
+  {
+   "hero_id": 12,
+   "vs_hero_id": 121,
+   "delta": 0.02305
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 4,
+   "delta": 0.018112
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 8,
+   "delta": -0.029057
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 12,
+   "delta": -0.014829
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 17,
+   "delta": 0.033617
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 20,
+   "delta": -0.031813
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 48,
+   "delta": -0.014597
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 73,
+   "delta": 0.016712
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 76,
+   "delta": -0.014364
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 102,
+   "delta": 0.021762
+  },
+  {
+   "hero_id": 13,
+   "vs_hero_id": 104,
+   "delta": 0.016058
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 15,
+   "delta": 0.023757
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 18,
+   "delta": 0.027735
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 24,
+   "delta": -0.032192
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 28,
+   "delta": -0.025696
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 46,
+   "delta": 0.030888
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 57,
+   "delta": -0.03599
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 66,
+   "delta": 0.022511
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 90,
+   "delta": 0.023098
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 121,
+   "delta": 0.029433
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 123,
+   "delta": -0.031397
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 131,
+   "delta": 0.020138
+  },
+  {
+   "hero_id": 14,
+   "vs_hero_id": 132,
+   "delta": -0.03193
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 2,
+   "delta": 0.022818
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 14,
+   "delta": -0.023757
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 16,
+   "delta": -0.030761
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 43,
+   "delta": -0.023398
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 51,
+   "delta": -0.024953
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 64,
+   "delta": -0.02206
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 67,
+   "delta": 0.022647
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 88,
+   "delta": 0.032224
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 93,
+   "delta": 0.03231
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 99,
+   "delta": 0.023307
+  },
+  {
+   "hero_id": 15,
+   "vs_hero_id": 112,
+   "delta": -0.025176
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 6,
+   "delta": 0.028763
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 8,
+   "delta": 0.032421
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 15,
+   "delta": 0.030761
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 34,
+   "delta": -0.028927
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 54,
+   "delta": 0.024816
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 55,
+   "delta": -0.025956
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 74,
+   "delta": -0.032081
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 77,
+   "delta": 0.022916
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 83,
+   "delta": -0.055281
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 97,
+   "delta": -0.024902
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 109,
+   "delta": 0.025293
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 123,
+   "delta": -0.034786
+  },
+  {
+   "hero_id": 16,
+   "vs_hero_id": 124,
+   "delta": 0.025886
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 10,
+   "delta": 0.032559
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 12,
+   "delta": 0.029199
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 13,
+   "delta": -0.033617
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 26,
+   "delta": 0.026575
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 31,
+   "delta": 0.026641
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 37,
+   "delta": -0.016884
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 71,
+   "delta": -0.028815
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 76,
+   "delta": 0.026303
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 77,
+   "delta": 0.02991
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 79,
+   "delta": -0.035594
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 101,
+   "delta": -0.026448
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 104,
+   "delta": -0.030224
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 127,
+   "delta": 0.023535
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 128,
+   "delta": 0.022885
+  },
+  {
+   "hero_id": 17,
+   "vs_hero_id": 133,
+   "delta": -0.017343
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 14,
+   "delta": -0.027735
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 27,
+   "delta": 0.031044
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 32,
+   "delta": 0.026232
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 48,
+   "delta": -0.029169
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 51,
+   "delta": 0.024794
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 67,
+   "delta": 0.019394
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 69,
+   "delta": 0.021823
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 93,
+   "delta": 0.029007
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 94,
+   "delta": 0.022661
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 106,
+   "delta": -0.02521
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 111,
+   "delta": -0.02469
+  },
+  {
+   "hero_id": 18,
+   "vs_hero_id": 112,
+   "delta": -0.021227
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 4,
+   "delta": 0.025105
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 20,
+   "delta": -0.031217
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 33,
+   "delta": -0.026638
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 46,
+   "delta": -0.025514
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 78,
+   "delta": -0.027799
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 90,
+   "delta": -0.024434
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 92,
+   "delta": 0.017616
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 101,
+   "delta": 0.027387
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 104,
+   "delta": 0.019646
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 105,
+   "delta": 0.024665
+  },
+  {
+   "hero_id": 19,
+   "vs_hero_id": 125,
+   "delta": 0.020146
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 5,
+   "delta": 0.036779
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 6,
+   "delta": 0.029639
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 11,
+   "delta": -0.048275
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 12,
+   "delta": -0.051639
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 13,
+   "delta": 0.031813
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 19,
+   "delta": 0.031217
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 21,
+   "delta": -0.025774
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 22,
+   "delta": 0.022967
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 23,
+   "delta": 0.034581
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 25,
+   "delta": 0.051785
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 29,
+   "delta": -0.023021
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 30,
+   "delta": -0.026675
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 31,
+   "delta": -0.029435
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 33,
+   "delta": -0.10418
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 36,
+   "delta": 0.076853
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 38,
+   "delta": 0.027322
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 40,
+   "delta": -0.034809
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 42,
+   "delta": -0.059738
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 44,
+   "delta": 0.025877
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 47,
+   "delta": 0.021089
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 50,
+   "delta": 0.037082
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 52,
+   "delta": 0.05942
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 54,
+   "delta": -0.055726
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 55,
+   "delta": -0.036658
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 56,
+   "delta": -0.035685
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 60,
+   "delta": -0.034226
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 61,
+   "delta": -0.047295
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 65,
+   "delta": 0.026104
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 67,
+   "delta": 0.03791
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 71,
+   "delta": -0.03288
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 73,
+   "delta": 0.033188
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 75,
+   "delta": 0.048316
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 77,
+   "delta": -0.021978
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 81,
+   "delta": 0.061063
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 89,
+   "delta": -0.040995
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 91,
+   "delta": 0.042385
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 93,
+   "delta": 0.034717
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 96,
+   "delta": -0.025372
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 98,
+   "delta": 0.027599
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 101,
+   "delta": 0.053486
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 105,
+   "delta": -0.027037
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 107,
+   "delta": -0.039682
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 109,
+   "delta": -0.045118
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 111,
+   "delta": -0.049681
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 112,
+   "delta": -0.057273
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 114,
+   "delta": 0.031395
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 115,
+   "delta": -0.046761
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 118,
+   "delta": 0.030003
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 125,
+   "delta": 0.06228
+  },
+  {
+   "hero_id": 20,
+   "vs_hero_id": 129,
+   "delta": 0.041653
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 20,
+   "delta": 0.025774
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 27,
+   "delta": 0.019332
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 33,
+   "delta": 0.019268
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 40,
+   "delta": -0.02204
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 48,
+   "delta": -0.021255
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 77,
+   "delta": 0.012364
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 91,
+   "delta": -0.017297
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 101,
+   "delta": -0.027573
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 109,
+   "delta": -0.030458
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 122,
+   "delta": -0.020435
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 125,
+   "delta": -0.026652
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 130,
+   "delta": 0.01907
+  },
+  {
+   "hero_id": 21,
+   "vs_hero_id": 133,
+   "delta": 0.022746
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 10,
+   "delta": 0.021489
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 20,
+   "delta": -0.022967
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 27,
+   "delta": -0.022916
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 74,
+   "delta": 0.048269
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 84,
+   "delta": -0.018022
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 87,
+   "delta": 0.033962
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 88,
+   "delta": -0.031046
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 101,
+   "delta": -0.022931
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 106,
+   "delta": 0.050649
+  },
+  {
+   "hero_id": 22,
+   "vs_hero_id": 111,
+   "delta": 0.024123
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 20,
+   "delta": -0.034581
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 24,
+   "delta": 0.032639
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 29,
+   "delta": -0.021621
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 51,
+   "delta": 0.038285
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 84,
+   "delta": 0.025339
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 97,
+   "delta": 0.02014
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 99,
+   "delta": -0.03474
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 106,
+   "delta": -0.026563
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 111,
+   "delta": -0.023564
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 113,
+   "delta": 0.02656
+  },
+  {
+   "hero_id": 23,
+   "vs_hero_id": 117,
+   "delta": -0.027987
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 3,
+   "delta": 0.032116
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 7,
+   "delta": 0.042562
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 8,
+   "delta": 0.059079
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 14,
+   "delta": 0.032192
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 23,
+   "delta": -0.032639
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 26,
+   "delta": 0.021884
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 32,
+   "delta": 0.028849
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 33,
+   "delta": 0.052076
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 38,
+   "delta": -0.025251
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 40,
+   "delta": -0.030367
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 41,
+   "delta": -0.030947
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 52,
+   "delta": -0.02531
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 54,
+   "delta": 0.023789
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 56,
+   "delta": 0.024197
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 65,
+   "delta": -0.028512
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 67,
+   "delta": 0.025153
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 69,
+   "delta": -0.044324
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 70,
+   "delta": -0.026304
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 71,
+   "delta": -0.033259
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 74,
+   "delta": -0.046117
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 84,
+   "delta": -0.059342
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 86,
+   "delta": -0.015833
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 92,
+   "delta": -0.024123
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 96,
+   "delta": -0.026583
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 100,
+   "delta": 0.027469
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 102,
+   "delta": 0.034068
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 103,
+   "delta": 0.036368
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 105,
+   "delta": -0.029816
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 107,
+   "delta": -0.026873
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 108,
+   "delta": 0.018848
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 115,
+   "delta": -0.049537
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 119,
+   "delta": -0.027301
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 121,
+   "delta": -0.038689
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 122,
+   "delta": -0.040658
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 124,
+   "delta": 0.030712
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 126,
+   "delta": 0.028414
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 127,
+   "delta": 0.024039
+  },
+  {
+   "hero_id": 24,
+   "vs_hero_id": 129,
+   "delta": 0.028233
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 4,
+   "delta": 0.017888
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 20,
+   "delta": -0.051785
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 35,
+   "delta": 0.01811
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 57,
+   "delta": -0.015691
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 60,
+   "delta": -0.015236
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 72,
+   "delta": 0.017876
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 81,
+   "delta": 0.022074
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 90,
+   "delta": -0.01575
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 106,
+   "delta": 0.024449
+  },
+  {
+   "hero_id": 25,
+   "vs_hero_id": 113,
+   "delta": -0.015162
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 17,
+   "delta": -0.026575
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 24,
+   "delta": -0.021884
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 33,
+   "delta": 0.02899
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 81,
+   "delta": 0.023558
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 83,
+   "delta": -0.032364
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 86,
+   "delta": -0.017423
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 96,
+   "delta": -0.015855
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 105,
+   "delta": -0.022085
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 106,
+   "delta": 0.030135
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 121,
+   "delta": -0.021566
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 124,
+   "delta": 0.021434
+  },
+  {
+   "hero_id": 26,
+   "vs_hero_id": 130,
+   "delta": 0.017533
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 7,
+   "delta": 0.031651
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 10,
+   "delta": -0.02532
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 18,
+   "delta": -0.031044
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 21,
+   "delta": -0.019332
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 22,
+   "delta": 0.022916
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 29,
+   "delta": 0.030879
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 30,
+   "delta": -0.016803
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 39,
+   "delta": -0.017239
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 40,
+   "delta": -0.026955
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 42,
+   "delta": -0.038929
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 48,
+   "delta": -0.034449
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 53,
+   "delta": -0.026007
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 54,
+   "delta": -0.041012
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 69,
+   "delta": -0.032597
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 71,
+   "delta": 0.035221
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 76,
+   "delta": 0.023619
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 77,
+   "delta": 0.016614
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 100,
+   "delta": -0.018296
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 107,
+   "delta": 0.055355
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 118,
+   "delta": 0.031501
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 126,
+   "delta": 0.021028
+  },
+  {
+   "hero_id": 27,
+   "vs_hero_id": 132,
+   "delta": 0.034829
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 14,
+   "delta": 0.025696
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 32,
+   "delta": -0.030795
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 35,
+   "delta": -0.032053
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 46,
+   "delta": -0.030242
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 48,
+   "delta": 0.029938
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 57,
+   "delta": 0.028806
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 62,
+   "delta": 0.022018
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 82,
+   "delta": -0.02013
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 83,
+   "delta": 0.029965
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 86,
+   "delta": 0.022482
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 89,
+   "delta": 0.028311
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 95,
+   "delta": 0.015755
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 97,
+   "delta": 0.038218
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 99,
+   "delta": -0.028297
+  },
+  {
+   "hero_id": 28,
+   "vs_hero_id": 106,
+   "delta": -0.041638
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 20,
+   "delta": 0.023021
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 23,
+   "delta": 0.021621
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 27,
+   "delta": -0.030879
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 41,
+   "delta": 0.017978
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 45,
+   "delta": -0.022949
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 68,
+   "delta": -0.023101
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 83,
+   "delta": 0.037536
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 104,
+   "delta": -0.031211
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 106,
+   "delta": 0.029026
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 108,
+   "delta": 0.021951
+  },
+  {
+   "hero_id": 29,
+   "vs_hero_id": 118,
+   "delta": -0.028891
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 8,
+   "delta": 0.022756
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 20,
+   "delta": 0.026675
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 27,
+   "delta": 0.016803
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 59,
+   "delta": 0.024226
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 72,
+   "delta": -0.015769
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 78,
+   "delta": -0.018341
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 81,
+   "delta": 0.015555
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 97,
+   "delta": -0.01413
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 114,
+   "delta": -0.01894
+  },
+  {
+   "hero_id": 30,
+   "vs_hero_id": 132,
+   "delta": -0.014088
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 1,
+   "delta": 0.017329
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 8,
+   "delta": 0.022863
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 17,
+   "delta": -0.026641
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 20,
+   "delta": 0.029435
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 33,
+   "delta": 0.022418
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 60,
+   "delta": 0.026095
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 89,
+   "delta": -0.022354
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 104,
+   "delta": -0.044321
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 105,
+   "delta": -0.019505
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 111,
+   "delta": 0.018988
+  },
+  {
+   "hero_id": 31,
+   "vs_hero_id": 118,
+   "delta": -0.041567
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 3,
+   "delta": -0.024617
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 4,
+   "delta": 0.029351
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 10,
+   "delta": -0.024018
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 18,
+   "delta": -0.026232
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 24,
+   "delta": -0.028849
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 28,
+   "delta": 0.030795
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 58,
+   "delta": 0.019715
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 63,
+   "delta": -0.018005
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 72,
+   "delta": 0.022199
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 73,
+   "delta": 0.024515
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 75,
+   "delta": 0.025646
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 86,
+   "delta": 0.023723
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 104,
+   "delta": 0.03691
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 110,
+   "delta": -0.031566
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 112,
+   "delta": -0.025222
+  },
+  {
+   "hero_id": 32,
+   "vs_hero_id": 120,
+   "delta": -0.020658
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 7,
+   "delta": 0.029056
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 9,
+   "delta": -0.023836
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 19,
+   "delta": 0.026638
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 20,
+   "delta": 0.10418
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 21,
+   "delta": -0.019268
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 24,
+   "delta": -0.052076
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 26,
+   "delta": -0.02899
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 31,
+   "delta": -0.022418
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 34,
+   "delta": 0.042075
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 84,
+   "delta": -0.031206
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 89,
+   "delta": -0.03411
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 92,
+   "delta": 0.015237
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 97,
+   "delta": -0.025724
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 102,
+   "delta": -0.031837
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 118,
+   "delta": -0.029288
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 121,
+   "delta": 0.02911
+  },
+  {
+   "hero_id": 33,
+   "vs_hero_id": 132,
+   "delta": -0.038513
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 2,
+   "delta": -0.036358
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 4,
+   "delta": -0.045944
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 5,
+   "delta": 0.019899
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 6,
+   "delta": 0.022829
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 16,
+   "delta": 0.028927
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 33,
+   "delta": -0.042075
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 35,
+   "delta": -0.022211
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 36,
+   "delta": 0.024769
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 39,
+   "delta": -0.017472
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 48,
+   "delta": -0.031307
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 50,
+   "delta": -0.028699
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 53,
+   "delta": -0.026167
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 55,
+   "delta": -0.025339
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 62,
+   "delta": 0.022629
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 66,
+   "delta": 0.034606
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 76,
+   "delta": -0.043529
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 78,
+   "delta": -0.02802
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 79,
+   "delta": 0.021392
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 88,
+   "delta": -0.037955
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 92,
+   "delta": 0.022647
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 93,
+   "delta": 0.029594
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 96,
+   "delta": 0.039089
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 105,
+   "delta": 0.05049
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 108,
+   "delta": -0.021231
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 121,
+   "delta": 0.053714
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 122,
+   "delta": 0.043053
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 123,
+   "delta": -0.042174
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 130,
+   "delta": -0.028417
+  },
+  {
+   "hero_id": 34,
+   "vs_hero_id": 131,
+   "delta": 0.04594
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 25,
+   "delta": -0.01811
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 28,
+   "delta": 0.032053
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 34,
+   "delta": 0.022211
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 40,
+   "delta": 0.021254
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 42,
+   "delta": -0.022256
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 51,
+   "delta": -0.033426
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 79,
+   "delta": -0.03589
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 81,
+   "delta": 0.023715
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 97,
+   "delta": -0.023022
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 109,
+   "delta": 0.023166
+  },
+  {
+   "hero_id": 35,
+   "vs_hero_id": 119,
+   "delta": -0.025146
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 20,
+   "delta": -0.076853
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 34,
+   "delta": -0.024769
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 46,
+   "delta": -0.021781
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 69,
+   "delta": 0.017845
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 97,
+   "delta": 0.017727
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 113,
+   "delta": 0.021041
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 117,
+   "delta": -0.018697
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 118,
+   "delta": 0.021594
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 124,
+   "delta": -0.01947
+  },
+  {
+   "hero_id": 36,
+   "vs_hero_id": 133,
+   "delta": 0.017264
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 6,
+   "delta": -0.018593
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 17,
+   "delta": 0.016884
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 45,
+   "delta": -0.023293
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 59,
+   "delta": 0.015627
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 60,
+   "delta": -0.021642
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 64,
+   "delta": 0.024594
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 65,
+   "delta": 0.015749
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 66,
+   "delta": -0.017941
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 81,
+   "delta": 0.032638
+  },
+  {
+   "hero_id": 37,
+   "vs_hero_id": 87,
+   "delta": -0.023473
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 4,
+   "delta": 0.03008
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 20,
+   "delta": -0.027322
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 24,
+   "delta": 0.025251
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 46,
+   "delta": -0.02371
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 50,
+   "delta": -0.024811
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 83,
+   "delta": 0.021828
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 97,
+   "delta": 0.018023
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 104,
+   "delta": -0.037191
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 111,
+   "delta": -0.019592
+  },
+  {
+   "hero_id": 38,
+   "vs_hero_id": 132,
+   "delta": 0.022252
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 27,
+   "delta": 0.017239
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 34,
+   "delta": 0.017472
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 42,
+   "delta": -0.028331
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 51,
+   "delta": -0.019167
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 56,
+   "delta": -0.020806
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 94,
+   "delta": 0.021176
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 101,
+   "delta": 0.030646
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 109,
+   "delta": -0.020485
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 113,
+   "delta": -0.024231
+  },
+  {
+   "hero_id": 39,
+   "vs_hero_id": 133,
+   "delta": 0.020177
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 2,
+   "delta": -0.025894
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 4,
+   "delta": -0.038077
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 20,
+   "delta": 0.034809
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 21,
+   "delta": 0.02204
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 24,
+   "delta": 0.030367
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 27,
+   "delta": 0.026955
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 35,
+   "delta": -0.021254
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 45,
+   "delta": 0.033151
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 67,
+   "delta": -0.028351
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 74,
+   "delta": 0.027755
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 80,
+   "delta": 0.018765
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 81,
+   "delta": -0.029843
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 82,
+   "delta": -0.018133
+  },
+  {
+   "hero_id": 40,
+   "vs_hero_id": 87,
+   "delta": -0.034159
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 1,
+   "delta": -0.017482
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 24,
+   "delta": 0.030947
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 29,
+   "delta": -0.017978
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 53,
+   "delta": 0.028518
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 59,
+   "delta": 0.025831
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 74,
+   "delta": -0.020112
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 83,
+   "delta": 0.031252
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 96,
+   "delta": 0.026414
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 99,
+   "delta": -0.019912
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 120,
+   "delta": -0.018717
+  },
+  {
+   "hero_id": 41,
+   "vs_hero_id": 124,
+   "delta": -0.018119
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 4,
+   "delta": -0.025911
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 20,
+   "delta": 0.059738
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 27,
+   "delta": 0.038929
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 35,
+   "delta": 0.022256
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 39,
+   "delta": 0.028331
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 57,
+   "delta": -0.02332
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 94,
+   "delta": 0.031072
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 98,
+   "delta": 0.017494
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 101,
+   "delta": -0.023804
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 104,
+   "delta": 0.02927
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 114,
+   "delta": -0.024373
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 123,
+   "delta": -0.019017
+  },
+  {
+   "hero_id": 42,
+   "vs_hero_id": 126,
+   "delta": -0.018144
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 1,
+   "delta": 0.018807
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 11,
+   "delta": -0.020893
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 15,
+   "delta": 0.023398
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 53,
+   "delta": 0.02267
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 65,
+   "delta": 0.018917
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 87,
+   "delta": 0.023663
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 89,
+   "delta": -0.022033
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 100,
+   "delta": 0.028781
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 105,
+   "delta": -0.022687
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 107,
+   "delta": -0.020118
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 113,
+   "delta": -0.025187
+  },
+  {
+   "hero_id": 43,
+   "vs_hero_id": 117,
+   "delta": 0.021746
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 4,
+   "delta": 0.025374
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 20,
+   "delta": -0.025877
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 46,
+   "delta": -0.022534
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 48,
+   "delta": -0.019881
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 62,
+   "delta": 0.021063
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 66,
+   "delta": -0.023439
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 69,
+   "delta": 0.017534
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 81,
+   "delta": 0.026023
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 113,
+   "delta": -0.028237
+  },
+  {
+   "hero_id": 44,
+   "vs_hero_id": 132,
+   "delta": 0.023351
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 29,
+   "delta": 0.022949
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 37,
+   "delta": 0.023293
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 40,
+   "delta": -0.033151
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 49,
+   "delta": 0.022575
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 51,
+   "delta": -0.033753
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 59,
+   "delta": 0.029959
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 68,
+   "delta": -0.030753
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 80,
+   "delta": -0.0224
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 82,
+   "delta": 0.027186
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 85,
+   "delta": -0.031747
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 87,
+   "delta": 0.030923
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 99,
+   "delta": 0.034119
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 117,
+   "delta": 0.027294
+  },
+  {
+   "hero_id": 45,
+   "vs_hero_id": 120,
+   "delta": -0.022205
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 5,
+   "delta": 0.031815
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 11,
+   "delta": 0.026634
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 14,
+   "delta": -0.030888
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 19,
+   "delta": 0.025514
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 28,
+   "delta": 0.030242
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 36,
+   "delta": 0.021781
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 38,
+   "delta": 0.02371
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 44,
+   "delta": 0.022534
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 50,
+   "delta": 0.023045
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 62,
+   "delta": -0.043762
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 66,
+   "delta": 0.043363
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 73,
+   "delta": -0.0217
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 75,
+   "delta": 0.028543
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 76,
+   "delta": -0.029968
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 98,
+   "delta": -0.021625
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 101,
+   "delta": -0.023685
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 111,
+   "delta": 0.03622
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 116,
+   "delta": 0.022233
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 117,
+   "delta": 0.025985
+  },
+  {
+   "hero_id": 46,
+   "vs_hero_id": 123,
+   "delta": -0.022805
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 7,
+   "delta": 0.022355
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 20,
+   "delta": -0.021089
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 55,
+   "delta": 0.038377
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 61,
+   "delta": 0.021094
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 92,
+   "delta": -0.017701
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 93,
+   "delta": -0.029497
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 112,
+   "delta": 0.026559
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 113,
+   "delta": -0.024703
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 123,
+   "delta": 0.023137
+  },
+  {
+   "hero_id": 47,
+   "vs_hero_id": 124,
+   "delta": -0.025992
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 2,
+   "delta": -0.035431
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 4,
+   "delta": -0.037563
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 13,
+   "delta": 0.014597
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 18,
+   "delta": 0.029169
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 21,
+   "delta": 0.021255
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 27,
+   "delta": 0.034449
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 28,
+   "delta": -0.029938
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 34,
+   "delta": 0.031307
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 44,
+   "delta": 0.019881
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 52,
+   "delta": 0.018544
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 57,
+   "delta": -0.031342
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 61,
+   "delta": 0.042903
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 69,
+   "delta": 0.030493
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 73,
+   "delta": 0.020812
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 77,
+   "delta": -0.019969
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 79,
+   "delta": 0.02653
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 81,
+   "delta": 0.03387
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 91,
+   "delta": 0.023017
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 95,
+   "delta": -0.016771
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 96,
+   "delta": 0.024155
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 113,
+   "delta": 0.025863
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 119,
+   "delta": 0.029776
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 123,
+   "delta": -0.032004
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 125,
+   "delta": -0.021529
+  },
+  {
+   "hero_id": 48,
+   "vs_hero_id": 130,
+   "delta": -0.025693
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 3,
+   "delta": -0.025096
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 5,
+   "delta": -0.019726
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 45,
+   "delta": -0.022575
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 57,
+   "delta": 0.029868
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 63,
+   "delta": -0.02053
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 71,
+   "delta": 0.0266
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 74,
+   "delta": -0.025375
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 78,
+   "delta": -0.021656
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 83,
+   "delta": 0.036776
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 91,
+   "delta": 0.018908
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 104,
+   "delta": 0.023995
+  },
+  {
+   "hero_id": 49,
+   "vs_hero_id": 123,
+   "delta": 0.025254
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 3,
+   "delta": -0.023884
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 4,
+   "delta": 0.031786
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 20,
+   "delta": -0.037082
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 34,
+   "delta": 0.028699
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 38,
+   "delta": 0.024811
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 46,
+   "delta": -0.023045
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 54,
+   "delta": -0.027782
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 56,
+   "delta": -0.019261
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 59,
+   "delta": 0.026248
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 62,
+   "delta": -0.028924
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 70,
+   "delta": 0.027423
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 87,
+   "delta": 0.03665
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 91,
+   "delta": 0.021995
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 107,
+   "delta": 0.037667
+  },
+  {
+   "hero_id": 50,
+   "vs_hero_id": 120,
+   "delta": -0.021184
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 7,
+   "delta": 0.025459
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 8,
+   "delta": 0.040394
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 11,
+   "delta": -0.025047
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 15,
+   "delta": 0.024953
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 18,
+   "delta": -0.024794
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 23,
+   "delta": -0.038285
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 35,
+   "delta": 0.033426
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 39,
+   "delta": 0.019167
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 45,
+   "delta": 0.033753
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 54,
+   "delta": 0.025566
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 57,
+   "delta": -0.034191
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 64,
+   "delta": 0.038222
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 69,
+   "delta": -0.028802
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 77,
+   "delta": 0.013125
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 83,
+   "delta": -0.045031
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 96,
+   "delta": -0.030318
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 103,
+   "delta": 0.017296
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 115,
+   "delta": -0.038336
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 122,
+   "delta": -0.024051
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 124,
+   "delta": 0.027847
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 127,
+   "delta": 0.022681
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 128,
+   "delta": 0.016171
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 129,
+   "delta": 0.016806
+  },
+  {
+   "hero_id": 51,
+   "vs_hero_id": 130,
+   "delta": 0.032832
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 20,
+   "delta": -0.05942
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 24,
+   "delta": 0.02531
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 48,
+   "delta": -0.018544
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 60,
+   "delta": -0.020764
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 69,
+   "delta": 0.020101
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 88,
+   "delta": 0.02227
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 104,
+   "delta": 0.015578
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 111,
+   "delta": -0.020163
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 114,
+   "delta": -0.015884
+  },
+  {
+   "hero_id": 52,
+   "vs_hero_id": 129,
+   "delta": 0.016172
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 6,
+   "delta": 0.025767
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 12,
+   "delta": -0.034826
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 27,
+   "delta": 0.026007
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 34,
+   "delta": 0.026167
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 41,
+   "delta": -0.028518
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 43,
+   "delta": -0.02267
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 65,
+   "delta": -0.035052
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 70,
+   "delta": -0.02523
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 88,
+   "delta": 0.034396
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 92,
+   "delta": -0.021366
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 94,
+   "delta": 0.028776
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 98,
+   "delta": -0.019761
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 104,
+   "delta": 0.029321
+  },
+  {
+   "hero_id": 53,
+   "vs_hero_id": 132,
+   "delta": -0.03703
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 16,
+   "delta": -0.024816
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 20,
+   "delta": 0.055726
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 24,
+   "delta": -0.023789
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 27,
+   "delta": 0.041012
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 50,
+   "delta": 0.027782
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 51,
+   "delta": -0.025566
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 79,
+   "delta": -0.022178
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 81,
+   "delta": 0.033592
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 94,
+   "delta": 0.026801
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 104,
+   "delta": 0.030283
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 120,
+   "delta": -0.024061
+  },
+  {
+   "hero_id": 54,
+   "vs_hero_id": 122,
+   "delta": -0.022196
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 2,
+   "delta": -0.032473
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 4,
+   "delta": -0.043725
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 10,
+   "delta": 0.033177
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 16,
+   "delta": 0.025956
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 20,
+   "delta": 0.036658
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 34,
+   "delta": 0.025339
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 47,
+   "delta": -0.038377
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 62,
+   "delta": -0.018564
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 69,
+   "delta": -0.027261
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 76,
+   "delta": -0.032633
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 80,
+   "delta": 0.016008
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 87,
+   "delta": 0.02644
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 115,
+   "delta": -0.024105
+  },
+  {
+   "hero_id": 55,
+   "vs_hero_id": 132,
+   "delta": -0.04698
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 20,
+   "delta": 0.035685
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 24,
+   "delta": -0.024197
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 39,
+   "delta": 0.020806
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 50,
+   "delta": 0.019261
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 57,
+   "delta": -0.021317
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 83,
+   "delta": -0.017772
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 94,
+   "delta": 0.019663
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 104,
+   "delta": 0.020036
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 109,
+   "delta": -0.028638
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 115,
+   "delta": -0.018895
+  },
+  {
+   "hero_id": 56,
+   "vs_hero_id": 126,
+   "delta": -0.016662
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 2,
+   "delta": -0.033603
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 4,
+   "delta": -0.039057
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 14,
+   "delta": 0.03599
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 25,
+   "delta": 0.015691
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 28,
+   "delta": -0.028806
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 42,
+   "delta": 0.02332
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 48,
+   "delta": 0.031342
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 49,
+   "delta": -0.029868
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 51,
+   "delta": 0.034191
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 56,
+   "delta": 0.021317
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 61,
+   "delta": 0.017596
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 62,
+   "delta": 0.036535
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 67,
+   "delta": -0.036966
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 72,
+   "delta": -0.032049
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 82,
+   "delta": -0.021376
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 97,
+   "delta": 0.031646
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 102,
+   "delta": 0.027334
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 117,
+   "delta": -0.03966
+  },
+  {
+   "hero_id": 57,
+   "vs_hero_id": 119,
+   "delta": 0.020537
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 3,
+   "delta": -0.028923
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 4,
+   "delta": 0.01825
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 7,
+   "delta": -0.018017
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 32,
+   "delta": -0.019715
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 74,
+   "delta": 0.030426
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 83,
+   "delta": 0.044688
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 101,
+   "delta": 0.017923
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 124,
+   "delta": -0.018143
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 131,
+   "delta": -0.019825
+  },
+  {
+   "hero_id": 58,
+   "vs_hero_id": 132,
+   "delta": 0.025195
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 30,
+   "delta": -0.024226
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 37,
+   "delta": -0.015627
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 41,
+   "delta": -0.025831
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 45,
+   "delta": -0.029959
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 50,
+   "delta": -0.026248
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 64,
+   "delta": 0.037711
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 71,
+   "delta": 0.026292
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 76,
+   "delta": -0.026341
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 79,
+   "delta": -0.022555
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 85,
+   "delta": 0.039993
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 88,
+   "delta": -0.023174
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 96,
+   "delta": 0.023578
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 101,
+   "delta": 0.0277
+  },
+  {
+   "hero_id": 59,
+   "vs_hero_id": 115,
+   "delta": 0.020436
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 3,
+   "delta": -0.029798
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 8,
+   "delta": 0.029851
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 9,
+   "delta": -0.027191
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 20,
+   "delta": 0.034226
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 25,
+   "delta": 0.015236
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 31,
+   "delta": -0.026095
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 37,
+   "delta": 0.021642
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 52,
+   "delta": 0.020764
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 80,
+   "delta": -0.025183
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 86,
+   "delta": 0.0224
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 89,
+   "delta": 0.034103
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 94,
+   "delta": -0.033179
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 105,
+   "delta": 0.028562
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 118,
+   "delta": 0.030333
+  },
+  {
+   "hero_id": 60,
+   "vs_hero_id": 128,
+   "delta": -0.025107
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 2,
+   "delta": -0.017235
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 20,
+   "delta": 0.047295
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 47,
+   "delta": -0.021094
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 48,
+   "delta": -0.042903
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 57,
+   "delta": -0.017596
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 65,
+   "delta": 0.016458
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 81,
+   "delta": 0.026775
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 83,
+   "delta": -0.01831
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 94,
+   "delta": 0.02348
+  },
+  {
+   "hero_id": 61,
+   "vs_hero_id": 104,
+   "delta": 0.029259
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 9,
+   "delta": -0.025188
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 28,
+   "delta": -0.022018
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 34,
+   "delta": -0.022629
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 44,
+   "delta": -0.021063
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 46,
+   "delta": 0.043762
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 50,
+   "delta": 0.028924
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 55,
+   "delta": 0.018564
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 57,
+   "delta": -0.036535
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 68,
+   "delta": 0.035284
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 71,
+   "delta": -0.021159
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 91,
+   "delta": -0.014007
+  },
+  {
+   "hero_id": 62,
+   "vs_hero_id": 132,
+   "delta": 0.020775
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 32,
+   "delta": 0.018005
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 49,
+   "delta": 0.02053
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 94,
+   "delta": 0.026222
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 97,
+   "delta": -0.021469
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 101,
+   "delta": -0.017983
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 104,
+   "delta": 0.026842
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 105,
+   "delta": -0.020036
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 106,
+   "delta": 0.018574
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 115,
+   "delta": -0.017049
+  },
+  {
+   "hero_id": 63,
+   "vs_hero_id": 121,
+   "delta": -0.018193
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 8,
+   "delta": 0.030423
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 15,
+   "delta": 0.02206
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 37,
+   "delta": -0.024594
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 51,
+   "delta": -0.038222
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 59,
+   "delta": -0.037711
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 70,
+   "delta": -0.027486
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 81,
+   "delta": 0.034313
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 83,
+   "delta": -0.030943
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 85,
+   "delta": 0.020851
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 119,
+   "delta": -0.022992
+  },
+  {
+   "hero_id": 64,
+   "vs_hero_id": 130,
+   "delta": 0.021128
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 2,
+   "delta": -0.024764
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 20,
+   "delta": -0.026104
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 24,
+   "delta": 0.028512
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 37,
+   "delta": -0.015749
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 43,
+   "delta": -0.018917
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 53,
+   "delta": 0.035052
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 61,
+   "delta": -0.016458
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 79,
+   "delta": -0.018973
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 87,
+   "delta": 0.021046
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 109,
+   "delta": 0.03559
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 111,
+   "delta": 0.033773
+  },
+  {
+   "hero_id": 65,
+   "vs_hero_id": 121,
+   "delta": -0.023896
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 3,
+   "delta": -0.020508
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 14,
+   "delta": -0.022511
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 34,
+   "delta": -0.034606
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 37,
+   "delta": 0.017941
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 44,
+   "delta": 0.023439
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 46,
+   "delta": -0.043363
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 82,
+   "delta": 0.020738
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 90,
+   "delta": -0.020788
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 98,
+   "delta": 0.023929
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 104,
+   "delta": 0.023738
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 114,
+   "delta": -0.019481
+  },
+  {
+   "hero_id": 66,
+   "vs_hero_id": 118,
+   "delta": 0.020388
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 3,
+   "delta": -0.042385
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 15,
+   "delta": -0.022647
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 18,
+   "delta": -0.019394
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 20,
+   "delta": -0.03791
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 24,
+   "delta": -0.025153
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 40,
+   "delta": 0.028351
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 57,
+   "delta": 0.036966
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 72,
+   "delta": 0.021201
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 89,
+   "delta": 0.02128
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 114,
+   "delta": 0.027692
+  },
+  {
+   "hero_id": 67,
+   "vs_hero_id": 125,
+   "delta": 0.02311
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 3,
+   "delta": 0.022763
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 8,
+   "delta": -0.02725
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 29,
+   "delta": 0.023101
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 45,
+   "delta": 0.030753
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 62,
+   "delta": -0.035284
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 80,
+   "delta": 0.026713
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 81,
+   "delta": -0.029437
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 89,
+   "delta": -0.038166
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 95,
+   "delta": -0.017424
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 104,
+   "delta": -0.036512
+  },
+  {
+   "hero_id": 68,
+   "vs_hero_id": 117,
+   "delta": 0.025687
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 3,
+   "delta": -0.028127
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 10,
+   "delta": -0.031212
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 18,
+   "delta": -0.021823
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 24,
+   "delta": 0.044324
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 27,
+   "delta": 0.032597
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 36,
+   "delta": -0.017845
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 44,
+   "delta": -0.017534
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 48,
+   "delta": -0.030493
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 51,
+   "delta": 0.028802
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 52,
+   "delta": -0.020101
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 55,
+   "delta": 0.027261
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 84,
+   "delta": 0.030593
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 91,
+   "delta": -0.01402
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 100,
+   "delta": -0.019343
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 121,
+   "delta": -0.031103
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 128,
+   "delta": -0.01803
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 130,
+   "delta": 0.019525
+  },
+  {
+   "hero_id": 69,
+   "vs_hero_id": 133,
+   "delta": 0.025606
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 1,
+   "delta": -0.023909
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 24,
+   "delta": 0.026304
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 50,
+   "delta": -0.027423
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 53,
+   "delta": 0.02523
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 64,
+   "delta": 0.027486
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 71,
+   "delta": -0.02221
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 89,
+   "delta": -0.02309
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 100,
+   "delta": 0.022886
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 110,
+   "delta": -0.02376
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 115,
+   "delta": 0.024528
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 123,
+   "delta": 0.024554
+  },
+  {
+   "hero_id": 70,
+   "vs_hero_id": 130,
+   "delta": -0.027077
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 4,
+   "delta": -0.0254
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 8,
+   "delta": 0.038278
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 17,
+   "delta": 0.028815
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 20,
+   "delta": 0.03288
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 24,
+   "delta": 0.033259
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 27,
+   "delta": -0.035221
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 49,
+   "delta": -0.0266
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 59,
+   "delta": -0.026292
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 62,
+   "delta": 0.021159
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 70,
+   "delta": 0.02221
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 113,
+   "delta": -0.024937
+  },
+  {
+   "hero_id": 71,
+   "vs_hero_id": 120,
+   "delta": 0.019689
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 1,
+   "delta": -0.018003
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 4,
+   "delta": -0.027834
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 7,
+   "delta": -0.030962
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 25,
+   "delta": -0.017876
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 30,
+   "delta": 0.015769
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 32,
+   "delta": -0.022199
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 57,
+   "delta": 0.032049
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 67,
+   "delta": -0.021201
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 85,
+   "delta": -0.026595
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 89,
+   "delta": 0.029293
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 105,
+   "delta": 0.020638
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 116,
+   "delta": -0.018678
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 123,
+   "delta": 0.046802
+  },
+  {
+   "hero_id": 72,
+   "vs_hero_id": 133,
+   "delta": 0.024932
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 7,
+   "delta": 0.029306
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 8,
+   "delta": -0.020371
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 9,
+   "delta": 0.020431
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 13,
+   "delta": -0.016712
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 20,
+   "delta": -0.033188
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 32,
+   "delta": -0.024515
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 46,
+   "delta": 0.0217
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 48,
+   "delta": -0.020812
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 74,
+   "delta": 0.035624
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 106,
+   "delta": 0.048849
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 111,
+   "delta": 0.038469
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 126,
+   "delta": -0.01994
+  },
+  {
+   "hero_id": 73,
+   "vs_hero_id": 129,
+   "delta": -0.016059
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 8,
+   "delta": 0.03096
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 16,
+   "delta": 0.032081
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 22,
+   "delta": -0.048269
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 24,
+   "delta": 0.046117
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 40,
+   "delta": -0.027755
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 41,
+   "delta": 0.020112
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 49,
+   "delta": 0.025375
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 58,
+   "delta": -0.030426
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 73,
+   "delta": -0.035624
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 95,
+   "delta": 0.020106
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 106,
+   "delta": -0.049442
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 108,
+   "delta": 0.026666
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 110,
+   "delta": -0.030158
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 113,
+   "delta": 0.036512
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 116,
+   "delta": -0.020961
+  },
+  {
+   "hero_id": 74,
+   "vs_hero_id": 133,
+   "delta": -0.017096
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 4,
+   "delta": 0.023439
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 20,
+   "delta": -0.048316
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 32,
+   "delta": -0.025646
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 46,
+   "delta": -0.028543
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 89,
+   "delta": 0.018588
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 101,
+   "delta": -0.02237
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 106,
+   "delta": 0.015333
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 121,
+   "delta": -0.032723
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 125,
+   "delta": 0.017408
+  },
+  {
+   "hero_id": 75,
+   "vs_hero_id": 132,
+   "delta": 0.034262
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 4,
+   "delta": 0.039377
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 8,
+   "delta": -0.022002
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 13,
+   "delta": 0.014364
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 17,
+   "delta": -0.026303
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 27,
+   "delta": -0.023619
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 34,
+   "delta": 0.043529
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 46,
+   "delta": 0.029968
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 55,
+   "delta": 0.032633
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 59,
+   "delta": 0.026341
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 89,
+   "delta": -0.037258
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 96,
+   "delta": 0.024655
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 98,
+   "delta": -0.019331
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 104,
+   "delta": -0.041229
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 112,
+   "delta": 0.030072
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 116,
+   "delta": 0.037016
+  },
+  {
+   "hero_id": 76,
+   "vs_hero_id": 119,
+   "delta": 0.019463
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 8,
+   "delta": 0.029692
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 16,
+   "delta": -0.022916
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 17,
+   "delta": -0.02991
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 20,
+   "delta": 0.021978
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 21,
+   "delta": -0.012364
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 27,
+   "delta": -0.016614
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 48,
+   "delta": 0.019969
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 51,
+   "delta": -0.013125
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 78,
+   "delta": 0.018848
+  },
+  {
+   "hero_id": 77,
+   "vs_hero_id": 81,
+   "delta": 0.022868
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 4,
+   "delta": 0.034221
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 7,
+   "delta": -0.036613
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 11,
+   "delta": 0.024065
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 19,
+   "delta": 0.027799
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 30,
+   "delta": 0.018341
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 34,
+   "delta": 0.02802
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 49,
+   "delta": 0.021656
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 77,
+   "delta": -0.018848
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 80,
+   "delta": -0.028207
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 85,
+   "delta": -0.022552
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 89,
+   "delta": -0.028127
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 90,
+   "delta": -0.025421
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 100,
+   "delta": -0.022046
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 102,
+   "delta": -0.026419
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 103,
+   "delta": -0.025937
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 105,
+   "delta": -0.023459
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 125,
+   "delta": 0.034098
+  },
+  {
+   "hero_id": 78,
+   "vs_hero_id": 131,
+   "delta": -0.024232
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 8,
+   "delta": -0.050847
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 9,
+   "delta": 0.020105
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 17,
+   "delta": 0.035594
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 34,
+   "delta": -0.021392
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 35,
+   "delta": 0.03589
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 48,
+   "delta": -0.02653
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 54,
+   "delta": 0.022178
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 59,
+   "delta": 0.022555
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 65,
+   "delta": 0.018973
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 87,
+   "delta": -0.02746
+  },
+  {
+   "hero_id": 79,
+   "vs_hero_id": 121,
+   "delta": -0.024345
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 1,
+   "delta": 0.020629
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 9,
+   "delta": 0.022256
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 40,
+   "delta": -0.018765
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 45,
+   "delta": 0.0224
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 55,
+   "delta": -0.016008
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 60,
+   "delta": 0.025183
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 68,
+   "delta": -0.026713
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 78,
+   "delta": 0.028207
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 89,
+   "delta": 0.029201
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 101,
+   "delta": -0.020352
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 116,
+   "delta": -0.017795
+  },
+  {
+   "hero_id": 80,
+   "vs_hero_id": 118,
+   "delta": 0.022809
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 9,
+   "delta": -0.02964
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 20,
+   "delta": -0.061063
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 25,
+   "delta": -0.022074
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 26,
+   "delta": -0.023558
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 30,
+   "delta": -0.015555
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 35,
+   "delta": -0.023715
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 37,
+   "delta": -0.032638
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 40,
+   "delta": 0.029843
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 44,
+   "delta": -0.026023
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 48,
+   "delta": -0.03387
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 54,
+   "delta": -0.033592
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 61,
+   "delta": -0.026775
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 64,
+   "delta": -0.034313
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 68,
+   "delta": 0.029437
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 77,
+   "delta": -0.022868
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 85,
+   "delta": 0.027988
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 102,
+   "delta": -0.054622
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 103,
+   "delta": -0.032969
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 104,
+   "delta": 0.029408
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 107,
+   "delta": 0.02841
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 113,
+   "delta": -0.035668
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 116,
+   "delta": 0.027114
+  },
+  {
+   "hero_id": 81,
+   "vs_hero_id": 132,
+   "delta": -0.041547
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 28,
+   "delta": 0.02013
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 40,
+   "delta": 0.018133
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 45,
+   "delta": -0.027186
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 57,
+   "delta": 0.021376
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 66,
+   "delta": -0.020738
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 83,
+   "delta": 0.046699
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 94,
+   "delta": -0.020609
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 106,
+   "delta": -0.028976
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 114,
+   "delta": -0.025576
+  },
+  {
+   "hero_id": 82,
+   "vs_hero_id": 115,
+   "delta": 0.01869
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 2,
+   "delta": -0.035206
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 6,
+   "delta": -0.029054
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 16,
+   "delta": 0.055281
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 26,
+   "delta": 0.032364
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 28,
+   "delta": -0.029965
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 29,
+   "delta": -0.037536
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 38,
+   "delta": -0.021828
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 41,
+   "delta": -0.031252
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 49,
+   "delta": -0.036776
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 51,
+   "delta": 0.045031
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 56,
+   "delta": 0.017772
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 58,
+   "delta": -0.044688
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 61,
+   "delta": 0.01831
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 64,
+   "delta": 0.030943
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 82,
+   "delta": -0.046699
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 84,
+   "delta": 0.030452
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 87,
+   "delta": -0.057929
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 92,
+   "delta": -0.036299
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 97,
+   "delta": 0.039506
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 99,
+   "delta": -0.054076
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 102,
+   "delta": 0.044619
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 103,
+   "delta": 0.030175
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 106,
+   "delta": -0.04299
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 110,
+   "delta": 0.023401
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 112,
+   "delta": 0.034398
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 117,
+   "delta": -0.025711
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 118,
+   "delta": 0.025739
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 120,
+   "delta": 0.03122
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 126,
+   "delta": 0.012777
+  },
+  {
+   "hero_id": 83,
+   "vs_hero_id": 133,
+   "delta": 0.02375
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 3,
+   "delta": 0.027443
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 8,
+   "delta": 0.036133
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 12,
+   "delta": 0.029206
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 22,
+   "delta": 0.018022
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 23,
+   "delta": -0.025339
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 24,
+   "delta": 0.059342
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 33,
+   "delta": 0.031206
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 69,
+   "delta": -0.030593
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 83,
+   "delta": -0.030452
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 93,
+   "delta": -0.029901
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 104,
+   "delta": -0.033238
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 112,
+   "delta": 0.032857
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 119,
+   "delta": -0.027553
+  },
+  {
+   "hero_id": 84,
+   "vs_hero_id": 127,
+   "delta": 0.032502
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 4,
+   "delta": -0.02795
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 45,
+   "delta": 0.031747
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 59,
+   "delta": -0.039993
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 64,
+   "delta": -0.020851
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 72,
+   "delta": 0.026595
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 78,
+   "delta": 0.022552
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 81,
+   "delta": -0.027988
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 88,
+   "delta": 0.028514
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 97,
+   "delta": 0.023253
+  },
+  {
+   "hero_id": 85,
+   "vs_hero_id": 106,
+   "delta": -0.016191
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 24,
+   "delta": 0.015833
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 26,
+   "delta": 0.017423
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 28,
+   "delta": -0.022482
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 32,
+   "delta": -0.023723
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 60,
+   "delta": -0.0224
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 87,
+   "delta": -0.021931
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 99,
+   "delta": -0.025182
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 102,
+   "delta": 0.015776
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 118,
+   "delta": 0.021883
+  },
+  {
+   "hero_id": 86,
+   "vs_hero_id": 123,
+   "delta": 0.016606
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 3,
+   "delta": -0.038224
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 4,
+   "delta": -0.036737
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 11,
+   "delta": 0.033855
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 22,
+   "delta": -0.033962
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 37,
+   "delta": 0.023473
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 40,
+   "delta": 0.034159
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 43,
+   "delta": -0.023663
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 45,
+   "delta": -0.030923
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 50,
+   "delta": -0.03665
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 55,
+   "delta": -0.02644
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 65,
+   "delta": -0.021046
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 79,
+   "delta": 0.02746
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 83,
+   "delta": 0.057929
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 86,
+   "delta": 0.021931
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 90,
+   "delta": -0.03853
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 93,
+   "delta": 0.031981
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 97,
+   "delta": 0.035634
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 105,
+   "delta": 0.029433
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 112,
+   "delta": -0.030638
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 117,
+   "delta": -0.026093
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 121,
+   "delta": 0.032804
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 122,
+   "delta": 0.037132
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 124,
+   "delta": 0.025088
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 125,
+   "delta": -0.026816
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 127,
+   "delta": -0.032182
+  },
+  {
+   "hero_id": 87,
+   "vs_hero_id": 130,
+   "delta": -0.044953
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 3,
+   "delta": -0.02417
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 12,
+   "delta": 0.02364
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 15,
+   "delta": -0.032224
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 22,
+   "delta": 0.031046
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 34,
+   "delta": 0.037955
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 52,
+   "delta": -0.02227
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 53,
+   "delta": -0.034396
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 59,
+   "delta": 0.023174
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 85,
+   "delta": -0.028514
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 95,
+   "delta": -0.022251
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 100,
+   "delta": -0.021881
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 109,
+   "delta": -0.028835
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 112,
+   "delta": 0.023277
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 126,
+   "delta": 0.013908
+  },
+  {
+   "hero_id": 88,
+   "vs_hero_id": 127,
+   "delta": 0.021027
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 12,
+   "delta": 0.024499
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 20,
+   "delta": 0.040995
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 28,
+   "delta": -0.028311
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 31,
+   "delta": 0.022354
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 33,
+   "delta": 0.03411
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 43,
+   "delta": 0.022033
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 60,
+   "delta": -0.034103
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 67,
+   "delta": -0.02128
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 68,
+   "delta": 0.038166
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 70,
+   "delta": 0.02309
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 72,
+   "delta": -0.029293
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 75,
+   "delta": -0.018588
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 76,
+   "delta": 0.037258
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 78,
+   "delta": 0.028127
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 80,
+   "delta": -0.029201
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 93,
+   "delta": -0.035357
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 95,
+   "delta": -0.017738
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 105,
+   "delta": -0.02585
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 106,
+   "delta": 0.069672
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 110,
+   "delta": 0.019504
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 113,
+   "delta": -0.041187
+  },
+  {
+   "hero_id": 89,
+   "vs_hero_id": 121,
+   "delta": -0.046613
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 5,
+   "delta": 0.021313
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 8,
+   "delta": 0.035465
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 14,
+   "delta": -0.023098
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 19,
+   "delta": 0.024434
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 25,
+   "delta": 0.01575
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 66,
+   "delta": 0.020788
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 78,
+   "delta": 0.025421
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 87,
+   "delta": 0.03853
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 99,
+   "delta": 0.034806
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 109,
+   "delta": -0.031534
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 110,
+   "delta": -0.026193
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 111,
+   "delta": 0.029272
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 112,
+   "delta": -0.033801
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 123,
+   "delta": -0.027233
+  },
+  {
+   "hero_id": 90,
+   "vs_hero_id": 126,
+   "delta": -0.020484
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 9,
+   "delta": -0.021394
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 20,
+   "delta": -0.042385
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 21,
+   "delta": 0.017297
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 48,
+   "delta": -0.023017
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 49,
+   "delta": -0.018908
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 50,
+   "delta": -0.021995
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 62,
+   "delta": 0.014007
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 69,
+   "delta": 0.01402
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 113,
+   "delta": 0.01548
+  },
+  {
+   "hero_id": 91,
+   "vs_hero_id": 121,
+   "delta": 0.013869
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 19,
+   "delta": -0.017616
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 24,
+   "delta": 0.024123
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 33,
+   "delta": -0.015237
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 34,
+   "delta": -0.022647
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 47,
+   "delta": 0.017701
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 53,
+   "delta": 0.021366
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 83,
+   "delta": 0.036299
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 94,
+   "delta": -0.028722
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 95,
+   "delta": 0.014836
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 97,
+   "delta": 0.024575
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 110,
+   "delta": 0.033981
+  },
+  {
+   "hero_id": 92,
+   "vs_hero_id": 124,
+   "delta": -0.030564
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 4,
+   "delta": 0.029483
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 5,
+   "delta": -0.016209
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 15,
+   "delta": -0.03231
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 18,
+   "delta": -0.029007
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 20,
+   "delta": -0.034717
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 34,
+   "delta": -0.029594
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 47,
+   "delta": 0.029497
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 84,
+   "delta": 0.029901
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 87,
+   "delta": -0.031981
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 89,
+   "delta": 0.035357
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 94,
+   "delta": -0.027496
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 110,
+   "delta": 0.019008
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 115,
+   "delta": 0.019499
+  },
+  {
+   "hero_id": 93,
+   "vs_hero_id": 132,
+   "delta": 0.050402
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 4,
+   "delta": 0.029061
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 5,
+   "delta": -0.015727
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 10,
+   "delta": -0.024285
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 18,
+   "delta": -0.022661
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 39,
+   "delta": -0.021176
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 42,
+   "delta": -0.031072
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 53,
+   "delta": -0.028776
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 54,
+   "delta": -0.026801
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 56,
+   "delta": -0.019663
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 60,
+   "delta": 0.033179
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 61,
+   "delta": -0.02348
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 63,
+   "delta": -0.026222
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 82,
+   "delta": 0.020609
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 92,
+   "delta": 0.028722
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 93,
+   "delta": 0.027496
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 95,
+   "delta": 0.018323
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 102,
+   "delta": -0.031827
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 114,
+   "delta": 0.040163
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 115,
+   "delta": 0.027422
+  },
+  {
+   "hero_id": 94,
+   "vs_hero_id": 131,
+   "delta": 0.023064
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 28,
+   "delta": -0.015755
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 48,
+   "delta": 0.016771
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 68,
+   "delta": 0.017424
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 74,
+   "delta": -0.020106
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 88,
+   "delta": 0.022251
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 89,
+   "delta": 0.017738
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 92,
+   "delta": -0.014836
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 94,
+   "delta": -0.018323
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 104,
+   "delta": -0.021871
+  },
+  {
+   "hero_id": 95,
+   "vs_hero_id": 123,
+   "delta": 0.015934
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 20,
+   "delta": 0.025372
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 24,
+   "delta": 0.026583
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 26,
+   "delta": 0.015855
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 34,
+   "delta": -0.039089
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 41,
+   "delta": -0.026414
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 48,
+   "delta": -0.024155
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 51,
+   "delta": 0.030318
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 59,
+   "delta": -0.023578
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 76,
+   "delta": -0.024655
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 111,
+   "delta": -0.026759
+  },
+  {
+   "hero_id": 96,
+   "vs_hero_id": 119,
+   "delta": 0.018973
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 16,
+   "delta": 0.024902
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 23,
+   "delta": -0.02014
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 28,
+   "delta": -0.038218
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 30,
+   "delta": 0.01413
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 33,
+   "delta": 0.025724
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 35,
+   "delta": 0.023022
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 36,
+   "delta": -0.017727
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 38,
+   "delta": -0.018023
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 57,
+   "delta": -0.031646
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 63,
+   "delta": 0.021469
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 83,
+   "delta": -0.039506
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 85,
+   "delta": -0.023253
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 87,
+   "delta": -0.035634
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 92,
+   "delta": -0.024575
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 102,
+   "delta": 0.0231
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 103,
+   "delta": 0.0149
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 106,
+   "delta": 0.027359
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 107,
+   "delta": -0.026526
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 121,
+   "delta": -0.029897
+  },
+  {
+   "hero_id": 97,
+   "vs_hero_id": 130,
+   "delta": 0.03226
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 1,
+   "delta": -0.018585
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 20,
+   "delta": -0.027599
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 42,
+   "delta": -0.017494
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 46,
+   "delta": 0.021625
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 53,
+   "delta": 0.019761
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 66,
+   "delta": -0.023929
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 76,
+   "delta": 0.019331
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 106,
+   "delta": 0.023205
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 113,
+   "delta": -0.031602
+  },
+  {
+   "hero_id": 98,
+   "vs_hero_id": 117,
+   "delta": 0.023286
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 2,
+   "delta": 0.028902
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 4,
+   "delta": 0.034682
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 7,
+   "delta": -0.032007
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 15,
+   "delta": -0.023307
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 23,
+   "delta": 0.03474
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 28,
+   "delta": 0.028297
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 41,
+   "delta": 0.019912
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 45,
+   "delta": -0.034119
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 83,
+   "delta": 0.054076
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 86,
+   "delta": 0.025182
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 90,
+   "delta": -0.034806
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 100,
+   "delta": -0.018755
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 101,
+   "delta": 0.033579
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 105,
+   "delta": 0.024956
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 106,
+   "delta": -0.039418
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 116,
+   "delta": -0.016328
+  },
+  {
+   "hero_id": 99,
+   "vs_hero_id": 117,
+   "delta": -0.025491
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 8,
+   "delta": -0.037058
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 24,
+   "delta": -0.027469
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 27,
+   "delta": 0.018296
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 43,
+   "delta": -0.028781
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 69,
+   "delta": 0.019343
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 70,
+   "delta": -0.022886
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 78,
+   "delta": 0.022046
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 88,
+   "delta": 0.021881
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 99,
+   "delta": 0.018755
+  },
+  {
+   "hero_id": 100,
+   "vs_hero_id": 118,
+   "delta": -0.024645
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 3,
+   "delta": 0.024454
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 4,
+   "delta": -0.029096
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 17,
+   "delta": 0.026448
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 19,
+   "delta": -0.027387
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 20,
+   "delta": -0.053486
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 21,
+   "delta": 0.027573
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 22,
+   "delta": 0.022931
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 39,
+   "delta": -0.030646
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 42,
+   "delta": 0.023804
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 46,
+   "delta": 0.023685
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 58,
+   "delta": -0.017923
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 59,
+   "delta": -0.0277
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 63,
+   "delta": 0.017983
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 75,
+   "delta": 0.02237
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 80,
+   "delta": 0.020352
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 99,
+   "delta": -0.033579
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 108,
+   "delta": -0.028011
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 118,
+   "delta": 0.035803
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 121,
+   "delta": 0.025433
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 122,
+   "delta": 0.024005
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 126,
+   "delta": -0.015051
+  },
+  {
+   "hero_id": 101,
+   "vs_hero_id": 128,
+   "delta": 0.017412
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 13,
+   "delta": -0.021762
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 24,
+   "delta": -0.034068
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 33,
+   "delta": 0.031837
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 57,
+   "delta": -0.027334
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 78,
+   "delta": 0.026419
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 81,
+   "delta": 0.054622
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 83,
+   "delta": -0.044619
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 86,
+   "delta": -0.015776
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 94,
+   "delta": 0.031827
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 97,
+   "delta": -0.0231
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 111,
+   "delta": 0.032053
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 124,
+   "delta": 0.028291
+  },
+  {
+   "hero_id": 102,
+   "vs_hero_id": 129,
+   "delta": -0.013477
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 8,
+   "delta": -0.025775
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 24,
+   "delta": -0.036368
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 51,
+   "delta": -0.017296
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 78,
+   "delta": 0.025937
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 81,
+   "delta": 0.032969
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 83,
+   "delta": -0.030175
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 97,
+   "delta": -0.0149
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 106,
+   "delta": 0.016102
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 114,
+   "delta": 0.018317
+  },
+  {
+   "hero_id": 103,
+   "vs_hero_id": 117,
+   "delta": 0.015468
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 5,
+   "delta": -0.026663
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 8,
+   "delta": -0.03019
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 13,
+   "delta": -0.016058
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 17,
+   "delta": 0.030224
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 19,
+   "delta": -0.019646
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 29,
+   "delta": 0.031211
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 31,
+   "delta": 0.044321
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 32,
+   "delta": -0.03691
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 38,
+   "delta": 0.037191
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 42,
+   "delta": -0.02927
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 49,
+   "delta": -0.023995
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 52,
+   "delta": -0.015578
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 53,
+   "delta": -0.029321
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 54,
+   "delta": -0.030283
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 56,
+   "delta": -0.020036
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 61,
+   "delta": -0.029259
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 63,
+   "delta": -0.026842
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 66,
+   "delta": -0.023738
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 68,
+   "delta": 0.036512
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 76,
+   "delta": 0.041229
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 81,
+   "delta": -0.029408
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 84,
+   "delta": 0.033238
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 95,
+   "delta": 0.021871
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 107,
+   "delta": 0.042899
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 108,
+   "delta": 0.025841
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 109,
+   "delta": -0.049208
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 115,
+   "delta": 0.020521
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 117,
+   "delta": 0.032226
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 119,
+   "delta": -0.022946
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 125,
+   "delta": 0.029709
+  },
+  {
+   "hero_id": 104,
+   "vs_hero_id": 129,
+   "delta": -0.024341
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 1,
+   "delta": -0.01758
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 19,
+   "delta": -0.024665
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 20,
+   "delta": 0.027037
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 24,
+   "delta": 0.029816
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 26,
+   "delta": 0.022085
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 31,
+   "delta": 0.019505
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 34,
+   "delta": -0.05049
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 43,
+   "delta": 0.022687
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 60,
+   "delta": -0.028562
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 63,
+   "delta": 0.020036
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 72,
+   "delta": -0.020638
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 78,
+   "delta": 0.023459
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 87,
+   "delta": -0.029433
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 89,
+   "delta": 0.02585
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 99,
+   "delta": -0.024956
+  },
+  {
+   "hero_id": 105,
+   "vs_hero_id": 111,
+   "delta": -0.033999
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 2,
+   "delta": 0.034683
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 4,
+   "delta": 0.03549
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 7,
+   "delta": -0.037279
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 11,
+   "delta": 0.042668
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 18,
+   "delta": 0.02521
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 22,
+   "delta": -0.050649
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 23,
+   "delta": 0.026563
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 25,
+   "delta": -0.024449
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 26,
+   "delta": -0.030135
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 28,
+   "delta": 0.041638
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 29,
+   "delta": -0.029026
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 63,
+   "delta": -0.018574
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 73,
+   "delta": -0.048849
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 74,
+   "delta": 0.049442
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 75,
+   "delta": -0.015333
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 82,
+   "delta": 0.028976
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 83,
+   "delta": 0.04299
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 85,
+   "delta": 0.016191
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 89,
+   "delta": -0.069672
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 97,
+   "delta": -0.027359
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 98,
+   "delta": -0.023205
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 99,
+   "delta": 0.039418
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 103,
+   "delta": -0.016102
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 116,
+   "delta": 0.025869
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 121,
+   "delta": 0.028167
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 128,
+   "delta": -0.02293
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 131,
+   "delta": -0.020083
+  },
+  {
+   "hero_id": 106,
+   "vs_hero_id": 133,
+   "delta": -0.0298
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 4,
+   "delta": -0.020938
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 8,
+   "delta": 0.023868
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 20,
+   "delta": 0.039682
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 24,
+   "delta": 0.026873
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 27,
+   "delta": -0.055355
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 43,
+   "delta": 0.020118
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 50,
+   "delta": -0.037667
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 81,
+   "delta": -0.02841
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 97,
+   "delta": 0.026526
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 104,
+   "delta": -0.042899
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 120,
+   "delta": 0.018973
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 122,
+   "delta": 0.023226
+  },
+  {
+   "hero_id": 107,
+   "vs_hero_id": 131,
+   "delta": 0.018907
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 4,
+   "delta": 0.031694
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 6,
+   "delta": -0.026099
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 24,
+   "delta": -0.018848
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 29,
+   "delta": -0.021951
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 34,
+   "delta": 0.021231
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 74,
+   "delta": -0.026666
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 101,
+   "delta": 0.028011
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 104,
+   "delta": -0.025841
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 112,
+   "delta": 0.026955
+  },
+  {
+   "hero_id": 108,
+   "vs_hero_id": 125,
+   "delta": 0.023019
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 12,
+   "delta": -0.028021
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 16,
+   "delta": -0.025293
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 20,
+   "delta": 0.045118
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 21,
+   "delta": 0.030458
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 35,
+   "delta": -0.023166
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 39,
+   "delta": 0.020485
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 56,
+   "delta": 0.028638
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 65,
+   "delta": -0.03559
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 88,
+   "delta": 0.028835
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 90,
+   "delta": 0.031534
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 104,
+   "delta": 0.049208
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 115,
+   "delta": -0.026896
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 123,
+   "delta": -0.054675
+  },
+  {
+   "hero_id": 109,
+   "vs_hero_id": 132,
+   "delta": -0.032697
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 10,
+   "delta": 0.022519
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 32,
+   "delta": 0.031566
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 70,
+   "delta": 0.02376
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 74,
+   "delta": 0.030158
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 83,
+   "delta": -0.023401
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 89,
+   "delta": -0.019504
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 90,
+   "delta": 0.026193
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 92,
+   "delta": -0.033981
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 93,
+   "delta": -0.019008
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 127,
+   "delta": -0.026059
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 128,
+   "delta": 0.018358
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 129,
+   "delta": -0.013137
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 132,
+   "delta": 0.037954
+  },
+  {
+   "hero_id": 110,
+   "vs_hero_id": 133,
+   "delta": -0.015988
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 4,
+   "delta": -0.040223
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 8,
+   "delta": 0.027713
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 18,
+   "delta": 0.02469
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 20,
+   "delta": 0.049681
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 22,
+   "delta": -0.024123
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 23,
+   "delta": 0.023564
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 31,
+   "delta": -0.018988
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 38,
+   "delta": 0.019592
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 46,
+   "delta": -0.03622
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 52,
+   "delta": 0.020163
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 65,
+   "delta": -0.033773
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 73,
+   "delta": -0.038469
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 90,
+   "delta": -0.029272
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 96,
+   "delta": 0.026759
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 102,
+   "delta": -0.032053
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 105,
+   "delta": 0.033999
+  },
+  {
+   "hero_id": 111,
+   "vs_hero_id": 114,
+   "delta": -0.021075
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 4,
+   "delta": -0.043977
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 10,
+   "delta": 0.032509
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 15,
+   "delta": 0.025176
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 18,
+   "delta": 0.021227
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 20,
+   "delta": 0.057273
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 32,
+   "delta": 0.025222
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 47,
+   "delta": -0.026559
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 76,
+   "delta": -0.030072
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 83,
+   "delta": -0.034398
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 84,
+   "delta": -0.032857
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 87,
+   "delta": 0.030638
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 88,
+   "delta": -0.023277
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 90,
+   "delta": 0.033801
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 108,
+   "delta": -0.026955
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 113,
+   "delta": 0.028385
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 129,
+   "delta": -0.015889
+  },
+  {
+   "hero_id": 112,
+   "vs_hero_id": 132,
+   "delta": -0.050213
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 10,
+   "delta": 0.026319
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 23,
+   "delta": -0.02656
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 25,
+   "delta": 0.015162
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 36,
+   "delta": -0.021041
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 39,
+   "delta": 0.024231
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 43,
+   "delta": 0.025187
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 44,
+   "delta": 0.028237
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 47,
+   "delta": 0.024703
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 48,
+   "delta": -0.025863
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 71,
+   "delta": 0.024937
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 74,
+   "delta": -0.036512
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 81,
+   "delta": 0.035668
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 89,
+   "delta": 0.041187
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 91,
+   "delta": -0.01548
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 98,
+   "delta": 0.031602
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 112,
+   "delta": -0.028385
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 121,
+   "delta": -0.026239
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 130,
+   "delta": 0.026614
+  },
+  {
+   "hero_id": 113,
+   "vs_hero_id": 133,
+   "delta": 0.033302
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 7,
+   "delta": -0.026436
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 20,
+   "delta": -0.031395
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 30,
+   "delta": 0.01894
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 42,
+   "delta": 0.024373
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 52,
+   "delta": 0.015884
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 66,
+   "delta": 0.019481
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 67,
+   "delta": -0.027692
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 82,
+   "delta": 0.025576
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 94,
+   "delta": -0.040163
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 103,
+   "delta": -0.018317
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 111,
+   "delta": 0.021075
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 121,
+   "delta": 0.024231
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 125,
+   "delta": -0.021701
+  },
+  {
+   "hero_id": 114,
+   "vs_hero_id": 131,
+   "delta": -0.025486
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 20,
+   "delta": 0.046761
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 24,
+   "delta": 0.049537
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 51,
+   "delta": 0.038336
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 55,
+   "delta": 0.024105
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 56,
+   "delta": 0.018895
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 59,
+   "delta": -0.020436
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 63,
+   "delta": 0.017049
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 70,
+   "delta": -0.024528
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 82,
+   "delta": -0.01869
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 93,
+   "delta": -0.019499
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 94,
+   "delta": -0.027422
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 104,
+   "delta": -0.020521
+  },
+  {
+   "hero_id": 115,
+   "vs_hero_id": 109,
+   "delta": 0.026896
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 4,
+   "delta": -0.024575
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 6,
+   "delta": 0.016491
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 46,
+   "delta": -0.022233
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 72,
+   "delta": 0.018678
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 74,
+   "delta": 0.020961
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 76,
+   "delta": -0.037016
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 80,
+   "delta": 0.017795
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 81,
+   "delta": -0.027114
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 99,
+   "delta": 0.016328
+  },
+  {
+   "hero_id": 116,
+   "vs_hero_id": 106,
+   "delta": -0.025869
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 3,
+   "delta": -0.027697
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 7,
+   "delta": -0.03991
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 9,
+   "delta": 0.020574
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 23,
+   "delta": 0.027987
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 36,
+   "delta": 0.018697
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 43,
+   "delta": -0.021746
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 45,
+   "delta": -0.027294
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 46,
+   "delta": -0.025985
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 57,
+   "delta": 0.03966
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 68,
+   "delta": -0.025687
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 83,
+   "delta": 0.025711
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 87,
+   "delta": 0.026093
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 98,
+   "delta": -0.023286
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 99,
+   "delta": 0.025491
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 103,
+   "delta": -0.015468
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 104,
+   "delta": -0.032226
+  },
+  {
+   "hero_id": 117,
+   "vs_hero_id": 118,
+   "delta": -0.02573
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 12,
+   "delta": 0.022765
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 20,
+   "delta": -0.030003
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 27,
+   "delta": -0.031501
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 29,
+   "delta": 0.028891
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 31,
+   "delta": 0.041567
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 33,
+   "delta": 0.029288
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 36,
+   "delta": -0.021594
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 60,
+   "delta": -0.030333
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 66,
+   "delta": -0.020388
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 80,
+   "delta": -0.022809
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 83,
+   "delta": -0.025739
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 86,
+   "delta": -0.021883
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 100,
+   "delta": 0.024645
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 101,
+   "delta": -0.035803
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 117,
+   "delta": 0.02573
+  },
+  {
+   "hero_id": 118,
+   "vs_hero_id": 132,
+   "delta": 0.025145
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 11,
+   "delta": -0.01927
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 24,
+   "delta": 0.027301
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 35,
+   "delta": 0.025146
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 48,
+   "delta": -0.029776
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 57,
+   "delta": -0.020537
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 64,
+   "delta": 0.022992
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 76,
+   "delta": -0.019463
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 84,
+   "delta": 0.027553
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 96,
+   "delta": -0.018973
+  },
+  {
+   "hero_id": 119,
+   "vs_hero_id": 104,
+   "delta": 0.022946
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 32,
+   "delta": 0.020658
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 41,
+   "delta": 0.018717
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 45,
+   "delta": 0.022205
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 50,
+   "delta": 0.021184
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 54,
+   "delta": 0.024061
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 71,
+   "delta": -0.019689
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 83,
+   "delta": -0.03122
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 107,
+   "delta": -0.018973
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 123,
+   "delta": -0.025754
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 124,
+   "delta": 0.021041
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 125,
+   "delta": -0.019862
+  },
+  {
+   "hero_id": 120,
+   "vs_hero_id": 128,
+   "delta": 0.016432
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 12,
+   "delta": -0.02305
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 14,
+   "delta": -0.029433
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 24,
+   "delta": 0.038689
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 26,
+   "delta": 0.021566
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 33,
+   "delta": -0.02911
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 34,
+   "delta": -0.053714
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 63,
+   "delta": 0.018193
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 65,
+   "delta": 0.023896
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 69,
+   "delta": 0.031103
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 75,
+   "delta": 0.032723
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 79,
+   "delta": 0.024345
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 87,
+   "delta": -0.032804
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 89,
+   "delta": 0.046613
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 91,
+   "delta": -0.013869
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 97,
+   "delta": 0.029897
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 101,
+   "delta": -0.025433
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 106,
+   "delta": -0.028167
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 113,
+   "delta": 0.026239
+  },
+  {
+   "hero_id": 121,
+   "vs_hero_id": 114,
+   "delta": -0.024231
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 3,
+   "delta": 0.029754
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 11,
+   "delta": -0.020105
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 21,
+   "delta": 0.020435
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 24,
+   "delta": 0.040658
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 34,
+   "delta": -0.043053
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 51,
+   "delta": 0.024051
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 54,
+   "delta": 0.022196
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 87,
+   "delta": -0.037132
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 101,
+   "delta": -0.024005
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 107,
+   "delta": -0.023226
+  },
+  {
+   "hero_id": 122,
+   "vs_hero_id": 125,
+   "delta": -0.0229
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 2,
+   "delta": -0.045496
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 4,
+   "delta": -0.032057
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 14,
+   "delta": 0.031397
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 16,
+   "delta": 0.034786
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 34,
+   "delta": 0.042174
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 42,
+   "delta": 0.019017
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 46,
+   "delta": 0.022805
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 47,
+   "delta": -0.023137
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 48,
+   "delta": 0.032004
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 49,
+   "delta": -0.025254
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 70,
+   "delta": -0.024554
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 72,
+   "delta": -0.046802
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 86,
+   "delta": -0.016606
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 90,
+   "delta": 0.027233
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 95,
+   "delta": -0.015934
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 109,
+   "delta": 0.054675
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 120,
+   "delta": 0.025754
+  },
+  {
+   "hero_id": 123,
+   "vs_hero_id": 127,
+   "delta": -0.026679
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 2,
+   "delta": 0.027991
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 4,
+   "delta": 0.043303
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 11,
+   "delta": 0.027198
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 16,
+   "delta": -0.025886
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 24,
+   "delta": -0.030712
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 26,
+   "delta": -0.021434
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 36,
+   "delta": 0.01947
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 41,
+   "delta": 0.018119
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 47,
+   "delta": 0.025992
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 51,
+   "delta": -0.027847
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 58,
+   "delta": 0.018143
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 87,
+   "delta": -0.025088
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 92,
+   "delta": 0.030564
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 102,
+   "delta": -0.028291
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 120,
+   "delta": -0.021041
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 132,
+   "delta": 0.03006
+  },
+  {
+   "hero_id": 124,
+   "vs_hero_id": 133,
+   "delta": -0.017393
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 19,
+   "delta": -0.020146
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 20,
+   "delta": -0.06228
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 21,
+   "delta": 0.026652
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 48,
+   "delta": 0.021529
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 67,
+   "delta": -0.02311
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 75,
+   "delta": -0.017408
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 78,
+   "delta": -0.034098
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 87,
+   "delta": 0.026816
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 104,
+   "delta": -0.029709
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 108,
+   "delta": -0.023019
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 114,
+   "delta": 0.021701
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 120,
+   "delta": 0.019862
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 122,
+   "delta": 0.0229
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 127,
+   "delta": -0.026188
+  },
+  {
+   "hero_id": 125,
+   "vs_hero_id": 130,
+   "delta": -0.02186
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 24,
+   "delta": -0.028414
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 27,
+   "delta": -0.021028
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 42,
+   "delta": 0.018144
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 56,
+   "delta": 0.016662
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 73,
+   "delta": 0.01994
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 83,
+   "delta": -0.012777
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 88,
+   "delta": -0.013908
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 90,
+   "delta": 0.020484
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 101,
+   "delta": 0.015051
+  },
+  {
+   "hero_id": 126,
+   "vs_hero_id": 133,
+   "delta": -0.014163
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 2,
+   "delta": 0.032044
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 17,
+   "delta": -0.023535
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 24,
+   "delta": -0.024039
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 51,
+   "delta": -0.022681
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 84,
+   "delta": -0.032502
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 87,
+   "delta": 0.032182
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 88,
+   "delta": -0.021027
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 110,
+   "delta": 0.026059
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 123,
+   "delta": 0.026679
+  },
+  {
+   "hero_id": 127,
+   "vs_hero_id": 125,
+   "delta": 0.026188
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 2,
+   "delta": 0.019685
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 6,
+   "delta": 0.017373
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 17,
+   "delta": -0.022885
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 51,
+   "delta": -0.016171
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 60,
+   "delta": 0.025107
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 69,
+   "delta": 0.01803
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 101,
+   "delta": -0.017412
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 106,
+   "delta": 0.02293
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 110,
+   "delta": -0.018358
+  },
+  {
+   "hero_id": 128,
+   "vs_hero_id": 120,
+   "delta": -0.016432
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 6,
+   "delta": -0.024722
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 20,
+   "delta": -0.041653
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 24,
+   "delta": -0.028233
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 51,
+   "delta": -0.016806
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 52,
+   "delta": -0.016172
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 73,
+   "delta": 0.016059
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 102,
+   "delta": 0.013477
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 104,
+   "delta": 0.024341
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 110,
+   "delta": 0.013137
+  },
+  {
+   "hero_id": 129,
+   "vs_hero_id": 112,
+   "delta": 0.015889
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 1,
+   "delta": 0.018027
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 21,
+   "delta": -0.01907
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 26,
+   "delta": -0.017533
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 34,
+   "delta": 0.028417
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 48,
+   "delta": 0.025693
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 51,
+   "delta": -0.032832
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 64,
+   "delta": -0.021128
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 69,
+   "delta": -0.019525
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 70,
+   "delta": 0.027077
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 87,
+   "delta": 0.044953
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 97,
+   "delta": -0.03226
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 113,
+   "delta": -0.026614
+  },
+  {
+   "hero_id": 130,
+   "vs_hero_id": 125,
+   "delta": 0.02186
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 4,
+   "delta": 0.018175
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 8,
+   "delta": -0.020851
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 14,
+   "delta": -0.020138
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 34,
+   "delta": -0.04594
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 58,
+   "delta": 0.019825
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 78,
+   "delta": 0.024232
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 94,
+   "delta": -0.023064
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 106,
+   "delta": 0.020083
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 107,
+   "delta": -0.018907
+  },
+  {
+   "hero_id": 131,
+   "vs_hero_id": 114,
+   "delta": 0.025486
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 8,
+   "delta": 0.036132
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 14,
+   "delta": 0.03193
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 27,
+   "delta": -0.034829
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 30,
+   "delta": 0.014088
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 33,
+   "delta": 0.038513
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 38,
+   "delta": -0.022252
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 44,
+   "delta": -0.023351
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 53,
+   "delta": 0.03703
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 55,
+   "delta": 0.04698
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 58,
+   "delta": -0.025195
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 62,
+   "delta": -0.020775
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 75,
+   "delta": -0.034262
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 81,
+   "delta": 0.041547
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 93,
+   "delta": -0.050402
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 109,
+   "delta": 0.032697
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 110,
+   "delta": -0.037954
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 112,
+   "delta": 0.050213
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 118,
+   "delta": -0.025145
+  },
+  {
+   "hero_id": 132,
+   "vs_hero_id": 124,
+   "delta": -0.03006
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 8,
+   "delta": -0.026544
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 17,
+   "delta": 0.017343
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 21,
+   "delta": -0.022746
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 36,
+   "delta": -0.017264
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 39,
+   "delta": -0.020177
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 69,
+   "delta": -0.025606
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 72,
+   "delta": -0.024932
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 74,
+   "delta": 0.017096
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 83,
+   "delta": -0.02375
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 106,
+   "delta": 0.0298
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 110,
+   "delta": 0.015988
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 113,
+   "delta": -0.033302
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 124,
+   "delta": 0.017393
+  },
+  {
+   "hero_id": 133,
+   "vs_hero_id": 126,
+   "delta": 0.014163
+  }
+ ]
+}

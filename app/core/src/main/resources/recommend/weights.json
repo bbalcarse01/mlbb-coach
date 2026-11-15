@@ -1,0 +1,65 @@
+{
+  "_comment": "Recommender tuning. Each component is scaled to roughly -1..+1, then weighted. Displayed score = 50 + 50 * total.",
+
+  "weights": { "meta": 0.35, "counter": 0.30, "synergy": 0.15, "comp_fit": 0.15, "comfort": 0.05 },
+
+  "meta": {
+    "_comment": "Win rate is pulled toward 50% for rarely picked heroes: shrunk = (wr*pr + 0.5*prior) / (pr + prior). pr = pick rate (proxy for sample size).",
+    "prior_pick_rate": 0.005,
+    "win_rate_scale": 0.06,
+    "ban_boost_max": 0.01,
+    "ban_rate_cap": 0.5
+  },
+
+  "counter": { "_comment": "avg win-rate delta vs revealed enemies; 0.03 (3%) maps to +1", "scale": 0.03 },
+  "synergy": { "_comment": "avg pair delta with revealed allies; 0.02 maps to +1", "scale": 0.02 },
+
+  "comp_fit": {
+    "magic_bonus": 0.6,
+    "physical_bonus": 0.6,
+    "frontline_bonus": 0.5,
+    "cc_bonus": 0.3,
+    "stack_penalty": 0.4,
+    "stack_limit": 3,
+    "min_allies_for_gaps": 1
+  },
+
+  "comfort": { "_comment": "Owner's comfort heroes get +1 on this component (Phase 4 UI)." },
+
+  "reasons": {
+    "min_counter_delta": 0.01,
+    "min_synergy_delta": 0.008,
+    "warn_countered_delta": -0.015,
+    "strong_meta": 0.5,
+    "high_ban_rate": 0.3,
+    "max_reasons": 3
+  },
+
+  "items": {
+    "max_changes": 2,
+    "rules": [
+      {
+        "id": "anti_heal", "satisfied_by": ["Sea Halberd", "Necklace of Durance", "Dominance Ice", "Glowing Wand"], "label": "enemy has healing", "enemy_filter": "sustain", "min_enemies": 1,
+        "keywords": ["heal", "regen", "sustain", "lifesteal", "spell vamp", "shield"],
+        "fallback": { "physical": "Sea Halberd", "magic": "Necklace of Durance", "frontline": "Dominance Ice" }
+      },
+      {
+        "id": "magic_defense", "satisfied_by": ["Athena's Shield", "Radiant Armor", "Tough Boots"], "label": "enemy is magic-heavy", "enemy_filter": "magic", "min_enemies": 3,
+        "keywords": ["magic"],
+        "fallback": { "frontline": "Athena's Shield" }
+      },
+      {
+        "id": "physical_defense", "satisfied_by": ["Antique Cuirass", "Blade Armor", "Dominance Ice", "Twilight Armor"], "label": "enemy is physical-heavy", "enemy_filter": "physical", "min_enemies": 3,
+        "keywords": ["physical", "crit", "basic attack", "marksman"],
+        "fallback": { "frontline": "Antique Cuirass" }
+      },
+      {
+        "id": "anti_cc", "satisfied_by": ["Tough Boots"], "label": "enemy has heavy crowd control", "enemy_filter": "cc", "min_enemies": 2,
+        "keywords": ["slow", "control", "stun", "crowd"],
+        "fallback": {}
+      }
+    ]
+  },
+
+  "top_n": 3
+}

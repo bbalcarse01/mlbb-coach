@@ -1,0 +1,548 @@
+[
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_da894b37bfb5cadb32307f371f31918a.png",
+     "name": "Miya",
+     "roadsortlabel": [
+      "Gold Lane",
+      ""
+     ],
+     "sortlabel": [
+      "Marksman",
+      ""
+     ],
+     "speciality": [
+      "Finisher",
+      "Damage"
+     ]
+    }
+   },
+   "hero_id": 1,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      6,
+      70,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      3,
+      15,
+      27
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      52,
+      101,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_df9a6990b1946d045e4d3a46c90725cf.png",
+     "name": "Balmond",
+     "roadsortlabel": [
+      "Jungling",
+      ""
+     ],
+     "sortlabel": [
+      "Fighter",
+      ""
+     ],
+     "speciality": [
+      "Damage",
+      "Regen"
+     ]
+    }
+   },
+   "hero_id": 2,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      55,
+      14,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      18,
+      15,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      53,
+      43,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_6bbfac806f29d29f17fea9e98d2d2fee.png",
+     "name": "Saber",
+     "roadsortlabel": [
+      "Jungling",
+      "Roaming"
+     ],
+     "sortlabel": [
+      "Assassin",
+      ""
+     ],
+     "speciality": [
+      "Charge",
+      "Finisher"
+     ]
+    }
+   },
+   "hero_id": 3,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      75,
+      33,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      18,
+      15,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      34,
+      76,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_18300163a5a912a84adb52b8d59b4618.png",
+     "name": "Alice",
+     "roadsortlabel": [
+      "Exp Lane",
+      "Jungling"
+     ],
+     "sortlabel": [
+      "Tank",
+      "Mage"
+     ],
+     "speciality": [
+      "Charge",
+      "Regen"
+     ]
+    }
+   },
+   "hero_id": 4,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      2,
+      85,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      91,
+      61,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      87,
+      58,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_ee1e0d80d87bb614a0c552ef028f85ce.png",
+     "name": "Nana",
+     "roadsortlabel": [
+      "Mid Lane",
+      ""
+     ],
+     "sortlabel": [
+      "Mage",
+      ""
+     ],
+     "speciality": [
+      "Poke",
+      "Burst"
+     ]
+    }
+   },
+   "hero_id": 5,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      14,
+      10,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      15,
+      75,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      16,
+      24,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_8b30576754be1a4f8bebd09df8d6bec7.png",
+     "name": "Tigreal",
+     "roadsortlabel": [
+      "Roaming",
+      ""
+     ],
+     "sortlabel": [
+      "Tank",
+      ""
+     ],
+     "speciality": [
+      "Crowd Control",
+      ""
+     ]
+    }
+   },
+   "hero_id": 6,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      38,
+      46,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      16,
+      22,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      61,
+      50,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_0f51b6906e08897aa02330d65b0deeac.png",
+     "name": "Alucard",
+     "roadsortlabel": [
+      "Jungling",
+      ""
+     ],
+     "sortlabel": [
+      "Fighter",
+      "Assassin"
+     ],
+     "speciality": [
+      "Chase",
+      "Damage"
+     ]
+    }
+   },
+   "hero_id": 7,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      41,
+      115,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      42,
+      109,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      10,
+      32,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_f49394186dc0e55d545da8377be83280.png",
+     "name": "Karina",
+     "roadsortlabel": [
+      "Jungling",
+      ""
+     ],
+     "sortlabel": [
+      "Assassin",
+      ""
+     ],
+     "speciality": [
+      "Finisher",
+      "Magic Damage"
+     ]
+    }
+   },
+   "hero_id": 8,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      6,
+      76,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      18,
+      60,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      9,
+      78,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_28f223447f0174336ff0922d364d81d3.png",
+     "name": "Akai",
+     "roadsortlabel": [
+      "Roaming",
+      ""
+     ],
+     "sortlabel": [
+      "Tank",
+      ""
+     ],
+     "speciality": [
+      "Guard",
+      "Crowd Control"
+     ]
+    }
+   },
+   "hero_id": 9,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      3,
+      15,
+      0
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      15,
+      46,
+      0
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      5,
+      48,
+      0
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_9bed3c0095335606e0ce616c6e5a8553.png",
+     "name": "Franco",
+     "roadsortlabel": [
+      "Roaming",
+      ""
+     ],
+     "sortlabel": [
+      "Tank",
+      ""
+     ],
+     "speciality": [
+      "Initiator",
+      "Control"
+     ]
+    }
+   },
+   "hero_id": 10,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      66,
+      8,
+      100
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      66,
+      34,
+      18
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      89,
+      17,
+      77
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_7e4e74bb161da0f477cc0d1819fa39e6.png",
+     "name": "Bane",
+     "roadsortlabel": [
+      "Jungling",
+      "Exp Lane"
+     ],
+     "sortlabel": [
+      "Fighter",
+      "Mage"
+     ],
+     "speciality": [
+      "Push",
+      "Burst"
+     ]
+    }
+   },
+   "hero_id": 11,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      6,
+      96
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      49,
+      70
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      66,
+      115
+     ]
+    }
+   }
+  }
+ },
+ {
+  "data": {
+   "hero": {
+    "data": {
+     "head": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_16_1235_1/100_2a733ac5b7d1f97093e82940af6f5008.png",
+     "name": "Bruno",
+     "roadsortlabel": [
+      "Gold Lane",
+      ""
+     ],
+     "sortlabel": [
+      "Marksman",
+      ""
+     ],
+     "speciality": [
+      "Finisher",
+      "Burst"
+     ]
+    }
+   },
+   "hero_id": 12,
+   "relation": {
+    "assist": {
+     "target_hero_id": [
+      10,
+      78
+     ]
+    },
+    "strong": {
+     "target_hero_id": [
+      60,
+      1
+     ]
+    },
+    "weak": {
+     "target_hero_id": [
+      41,
+      117
+     ]
+    }
+   }
+  }
+ }
+]

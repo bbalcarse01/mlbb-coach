@@ -1,0 +1,5 @@
+# Keep LF everywhere: data/manifest.json checksums are computed on LF bytes.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
