@@ -19,3 +19,8 @@ data-pipeline/debug/
 .DS_Store
 Thumbs.db
 *.egg-info/
+# Private screenshots / screen recordings (kept on this PC only)
+test-data/*.jpg
+test-data/*.jpeg
+test-data/*.png
+test-data/*.mp4

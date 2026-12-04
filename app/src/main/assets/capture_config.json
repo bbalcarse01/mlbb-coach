@@ -1,0 +1,7 @@
+{
+  "_comment": "Live coach (recording mode) timing. interval_ms = how often a frame is read; pick_interval_ms is used during the pick phases, when hero-name banners only show for ~1-2 s. Stops by itself when no draft screen is seen for no_draft_timeout_s, or when the draft is done.",
+  "interval_ms": 1000,
+  "pick_interval_ms": 500,
+  "no_draft_timeout_s": 180,
+  "stop_when_draft_done": true
+}

@@ -26,13 +26,23 @@
 
   "comfort": { "_comment": "Owner's comfort heroes get +1 on this component (Phase 4 UI)." },
 
+  "bans": {
+    "_comment": "Ban suggestions. threat = meta (shrunk win rate, as above) * w_meta + ban_rate * w_ban_rate + how badly it beats your lane's heroes * w_counters_my_lane. top_n bans shown.",
+    "w_meta": 0.5, "w_ban_rate": 1.0, "w_counters_my_lane": 0.5, "top_n": 3
+  },
+
+  "insights": {
+    "_comment": "Counter / draft panels. Deltas are win-rate changes (0.01 = 1%).",
+    "counters_per_enemy": 3, "avoid_per_enemy": 2, "heavy_damage_count": 3
+  },
+
   "reasons": {
     "min_counter_delta": 0.01,
     "min_synergy_delta": 0.008,
     "warn_countered_delta": -0.015,
     "strong_meta": 0.5,
     "high_ban_rate": 0.3,
-    "max_reasons": 3
+    "max_reasons": 2
   },
 
   "items": {

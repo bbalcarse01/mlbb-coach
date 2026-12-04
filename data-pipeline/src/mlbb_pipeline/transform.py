@@ -73,7 +73,7 @@ def _check_bracket(d: dict, cfg: dict) -> None:
     got = str(d.get("bigrank"))
     want = cfg["bracket"]["official_bigrank"]
     if got != want:
-        raise ValueError(f"record is bigrank={got}, expected {want} (Mythical Glory+). Refusing non-Glory data.")
+        raise ValueError(f"record is bigrank={got}, expected {want} ({cfg['bracket']['name']}). Refusing other-rank data.")
 
 
 def stats_from_official(records: list[dict], cfg: dict) -> tuple[list[S.HeroStat], datetime]:
@@ -118,8 +118,9 @@ def matchups_from_official(records: list[dict], cfg: dict) -> list[S.Matchup]:
     for main, other, inc in _pairs(records, cfg):
         acc[(other, main)].append(inc)
         acc[(main, other)].append(-inc)
+    # |delta| > 0.5 only happens with a handful of games (low ranks): noise, skipped.
     return [S.Matchup(hero_id=a, vs_hero_id=b, delta=round(sum(v) / len(v), 6))
-            for (a, b), v in sorted(acc.items())]
+            for (a, b), v in sorted(acc.items()) if abs(sum(v) / len(v)) <= 0.5]
 
 
 def synergy_from_official(records: list[dict], cfg: dict) -> list[S.SynergyPair]:
@@ -128,7 +129,7 @@ def synergy_from_official(records: list[dict], cfg: dict) -> list[S.SynergyPair]
     for main, other, inc in _pairs(records, cfg):
         acc[(min(main, other), max(main, other))].append(inc)
     return [S.SynergyPair(hero_a=a, hero_b=b, delta=round(sum(v) / len(v), 6))
-            for (a, b), v in sorted(acc.items())]
+            for (a, b), v in sorted(acc.items()) if abs(sum(v) / len(v)) <= 0.5]
 
 
 # ---------------- mlbbhub ----------------

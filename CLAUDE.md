@@ -24,7 +24,7 @@ If any feature request conflicts with these rules, stop and flag it instead of i
 | Main capture mode | **Recording mode**: MediaProjection in a foreground service (`foregroundServiceType="mediaProjection"`) |
 | Fallback mode | **Screenshot mode**: user takes a screenshot; app reads the latest image from MediaStore (or via Share intent) |
 | Output | Heads-up notification + optional Text-to-Speech voice + full detail screen inside the app |
-| Meta bracket | **Mythical Glory and above** (covers Mythical Immortal). Never use All-Ranks data |
+| Meta bracket | **Owner picks his rank** in the app: Epic, Legend, Mythic, Mythical Honor or Mythical Glory+ (default Glory+). Stats, counters and team-ups come from that rank. Never use All-Ranks data |
 | Role | Detect the owner's role from the draft screen; recommend ONLY heroes in that role's pool |
 | Data | Daily refreshed JSON produced by a separate Python pipeline; app caches and scores offline |
 
@@ -49,7 +49,8 @@ DraftStateMachine ── bans, ally picks, enemy picks, my slot, my role, pick o
 Recommender ── scores role-pool heroes still available
         │
         ▼
-OutputManager ── notification + TTS + in-app screen (top 3 picks)
+OutputManager ── notification + TTS + in-app screen (top 3 picks per lane, ban suggestions,
+                 counters per enemy hero, whole-draft team report)
 ```
 
 ### Recommender scoring (v1, weights in a config file)
@@ -88,7 +89,9 @@ Sources (in priority order; respect robots.txt and keep request rates low):
 
 Output files (versioned schema, validated with pydantic before commit):
 - `heroes.json` — id, name, roles, lanes, damage type, tags (frontline, cc, sustain), icon URL
-- `stats_glory.json` — win/pick/ban rate + sample size per hero, patch, fetched_at
+- `stats_glory.json` — win/pick/ban rate + sample size per hero, patch, fetched_at (Mythical Glory+)
+- `ranks.json` — same stats + matchups + synergy for Epic, Legend, Mythic, Mythical Honor (official
+  `bigrank` 5/6/7/8; Glory+ = 9; 101 = All-Ranks, never used)
 - `matchups.json` — hero-vs-hero win-rate deltas
 - `synergy.json` — ally pair deltas (if available; otherwise omit and weight = 0)
 - `builds.json` — emblem, talents, spell, core items per hero
@@ -132,7 +135,7 @@ open a GitHub issue instead of committing bad data.
 ## Inputs needed from Dean
 - 20–30 draft-phase screenshots from his own phone (different sides, pick orders, roles) for
   `/test-data` and `layout_config.json` calibration.
-- Phone model / screen resolution.
+- Phone model / screen resolution. → **POCO F8 Ultra** (Xiaomi HyperOS), screenshots are **2608×1200** landscape (aspect 2.173).
 - Optional: his comfort heroes per role.
 
 ## Working conventions

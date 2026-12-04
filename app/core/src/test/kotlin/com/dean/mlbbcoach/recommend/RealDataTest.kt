@@ -44,4 +44,17 @@ class RealDataTest {
         val antiHeal = RecommenderConfig.default().items.rules.first { it.id == "anti_heal" }.satisfiedBy.toSet()
         recs.forEach { r -> assertTrue("${r.hero.name}: ${r.adapted?.items}", r.adapted!!.items.any { it in antiHeal }) }
     }
+
+    @Test fun `every rank has data and changes the advice`() {
+        val data = load()
+        assertEquals(com.dean.mlbbcoach.data.Rank.entries.toList(), data.availableRanks)
+        val state = DraftState(myLane = Lane.ROAM)
+        val tops = com.dean.mlbbcoach.data.Rank.entries.associateWith { rk ->
+            val r = Recommender(data.forRank(rk))
+            val bans = InsightBuilder(r).bans(state)
+            println("$rk picks=${r.recommend(state).map { it.hero.name }} bans=${bans.map { "${it.hero.name} (${it.reason})" }}")
+            r.recommend(state).map { it.hero.id }
+        }
+        assertTrue("ranks should not all give identical picks", tops.values.toSet().size > 1)
+    }
 }

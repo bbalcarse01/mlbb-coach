@@ -1,0 +1,39 @@
+{
+  "_comment": "Where things are on the MLBB draft screen. x values are fractions of screen WIDTH, y values and sizes are fractions of screen HEIGHT. Measured on a POCO F8 Ultra (2608x1200). After an MLBB UI update, re-measure here - no code change needed.",
+  "layouts": [
+    {
+      "name": "poco_f8_ultra_2608x1200",
+      "aspect": 2.173,
+      "bans": {
+        "x": [0.08742, 0.13420, 0.18098, 0.22776, 0.27454, 0.72469, 0.77147, 0.81825, 0.86503, 0.91181],
+        "y": 0.04083,
+        "radius": 0.03583
+      },
+      "ally_rows": {
+        "count": 5,
+        "pitch": 0.15917,
+        "name_box": { "x0": 0.06135, "x1": 0.21472, "y": 0.25667, "half_height": 0.015 },
+        "lane_icon_big": { "x": 0.10391, "y": 0.17417, "size": 0.08333 },
+        "lane_icon_small": { "x": 0.07170, "y": 0.18833, "size": 0.04333 }
+      },
+      "text_regions": {
+        "title_max_y": 0.06,
+        "title_x0": 0.28, "title_x1": 0.78,
+        "banner_x0": 0.20, "banner_x1": 0.85, "banner_y0": 0.20, "banner_y1": 0.85,
+        "row_name_max_x": 0.25,
+        "row_name_tolerance": 0.035
+      }
+    }
+  ],
+  "thresholds": {
+    "ban_min_score": 0.60,
+    "ban_min_margin": 0.12,
+    "lane_min_score": 0.85,
+    "lane_min_margin": 0.12,
+    "my_name_yellow_ratio": 0.70,
+    "my_name_min_pixels": 100,
+    "hero_name_min_similarity": 0.80,
+    "player_name_min_similarity": 0.50,
+    "min_bans_for_draft_screen": 3
+  }
+}

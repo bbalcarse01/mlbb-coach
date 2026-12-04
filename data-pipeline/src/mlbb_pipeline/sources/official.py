@@ -5,7 +5,7 @@ How it works (found by inspecting the page, Nov 2026):
 - Requests carry an `authorization` signature header made by the page's own JavaScript.
 - We open the real page in headless Chromium, copy the headers from the page's first request,
   and send the same kind of query through the same browser session (same cookies), slowly.
-- Filters: bigrank "9" = Mythical Glory+ ; match_type 0 = counters, 1 = compatibility (synergy).
+- Filters: bigrank 5 Epic, 6 Legend, 7 Mythic, 8 Mythical Honor, 9 Mythical Glory+, 101 = ALL (never used) ; match_type 0 = counters, 1 = compatibility (synergy).
 
 This module only fetches raw records. Turning them into our schema happens in transform.py.
 """
@@ -106,14 +106,14 @@ class OfficialClient:
         sorts = [{"data": {"field": "hero_id", "order": "asc"}, "type": "sequence"}]
         return self.query(self.ocfg["heroes_source"], [], sorts, HERO_FIELDS)
 
-    def rank_records(self, match_type: int) -> list[dict]:
-        """Per-hero Glory+ stats with top/bottom-5 counters (0) or teammates (1)."""
+    def rank_records(self, match_type: int, bigrank: str | None = None) -> list[dict]:
+        """Per-hero stats for one rank bracket (default Glory+) with top/bottom-5 counters (0) or teammates (1)."""
         period = str(self.cfg["period_days"])
         src = self.ocfg["rank_source_by_period"].get(period)
         if not src:
             raise SourceError(f"no known official source id for period_days={period}")
         filters = [
-            {"field": "bigrank", "operator": "eq", "value": self.cfg["bracket"]["official_bigrank"]},
+            {"field": "bigrank", "operator": "eq", "value": bigrank or self.cfg["bracket"]["official_bigrank"]},
             {"field": "match_type", "operator": "eq", "value": match_type},
         ]
         sorts = [{"data": {"field": "main_heroid", "order": "asc"}, "type": "sequence"}]

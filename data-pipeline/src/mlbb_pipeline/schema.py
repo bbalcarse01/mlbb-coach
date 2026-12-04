@@ -165,6 +165,23 @@ class RolePoolsFile(FileHeader):
     classes: dict[str, list[int]]
 
 
+# ---------- ranks.json ----------
+class RankData(Strict):
+    key: str                          # epic, legend, mythic, honor
+    name: str                         # as shown on the official site
+    fetched_at: datetime
+    stats: list[HeroStat] = Field(min_length=1)
+    matchups: list[Matchup]
+    pairs: list[SynergyPair]
+
+
+class RanksFile(FileHeader):
+    period_days: int
+    semantics: str = ("Same meaning as stats_glory.json / matchups.json / synergy.json, one entry per rank bracket. "
+                      "Mythical Glory+ stays in those files. Never All-Ranks data.")
+    ranks: list[RankData] = Field(min_length=1)
+
+
 # ---------- manifest.json ----------
 class FileEntry(Strict):
     sha256: str

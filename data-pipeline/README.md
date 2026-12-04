@@ -9,6 +9,7 @@ and writes to `/data` at the repo root.
 |---|---|---|
 | Hero list, roles, lanes, specialities, icons | mobilelegends.com (official) | API behind `/hero`, source `2756564` |
 | Win / pick / ban rate, **Mythical Glory+** | official `/rank` | source `2756569` (7 days), filter `bigrank = "9"` |
+| Same + counters + team-ups for Epic / Legend / Mythic / Mythical Honor → `ranks.json` | official `/rank` | `bigrank` 5 / 6 / 7 / 8 (set in `config.json` → `extra_brackets`). A rank whose data looks wrong keeps its previous copy. |
 | Counters (matchups) | official | same source, `match_type = 0`: each hero's top-5 and bottom-5 |
 | Teammate synergy | official | same source, `match_type = 1` ("Compatibility") |
 | Builds: emblem, talents, spell, items, flex items | mlbbhub.com `/heroes/<slug>` | refreshed weekly (`builds_refresh_days`) |

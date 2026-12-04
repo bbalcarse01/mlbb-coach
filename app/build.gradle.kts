@@ -13,12 +13,20 @@ android {
         applicationId = "com.dean.mlbbcoach"
         minSdk = 29
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 7
+        versionName = "0.5.1"
+        // Only 64-bit ARM (the POCO F8 Ultra). Keeps ML Kit's native text-reader libs from bloating the APK.
+        ndk { abiFilters += "arm64-v8a" }
     }
 
     buildTypes {
-        release { isMinifyEnabled = false }
+        release {
+            // Strip unused code so the APK stays small enough to send to the phone.
+            isMinifyEnabled = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            // Personal app: signed with the same debug key, so it installs over the debug build.
+            signingConfig = signingConfigs.getByName("debug")
+        }
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -53,6 +61,8 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
     implementation("io.coil-kt:coil-compose:2.7.0")   // hero icons (cached on disk)
+    // On-device text reading. "Bundled" model: works offline; images never leave the phone.
+    implementation("com.google.mlkit:text-recognition:16.0.1")
 
     testImplementation("junit:junit:4.13.2")
 }

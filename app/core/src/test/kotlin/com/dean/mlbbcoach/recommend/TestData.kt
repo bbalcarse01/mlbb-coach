@@ -45,6 +45,7 @@ object TestData {
             HeroBuilds(2, listOf(build("exp"))),
         ),
         heroes: List<Hero> = all,
+        ranks: RanksFile? = null,
     ): CoachData {
         val lanes = Lane.entries.associate { lane -> lane.id to heroes.filter { lane.id in it.lanes }.map { it.id } }
         return CoachData(
@@ -54,6 +55,7 @@ object TestData {
             synergy?.let { SynergyFile(1, GEN, it) },
             BuildsFile(1, GEN, "2.2.23", builds),
             RolePoolsFile(1, GEN, lanes),
+            ranks,
         )
     }
 }

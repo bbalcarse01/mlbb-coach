@@ -15,6 +15,8 @@ data class RecommenderConfig(
     val reasons: ReasonCfg,
     val items: ItemCfg,
     @SerialName("top_n") val topN: Int = 3,
+    val bans: BanCfg = BanCfg(),
+    val insights: InsightCfg = InsightCfg(),
 ) {
     companion object {
         fun parse(text: String): RecommenderConfig = CoachData.json.decodeFromString(serializer(), text)
@@ -87,4 +89,19 @@ data class ItemRule(
     @SerialName("satisfied_by") val satisfiedBy: List<String> = emptyList(),
     /** Item to use when the hero's build has no matching flex item. Keys: physical, magic, frontline. */
     val fallback: Map<String, String> = emptyMap(),
+)
+
+@Serializable
+data class BanCfg(
+    @SerialName("w_meta") val wMeta: Double = 0.5,
+    @SerialName("w_ban_rate") val wBanRate: Double = 1.0,
+    @SerialName("w_counters_my_lane") val wCountersMyLane: Double = 0.5,
+    @SerialName("top_n") val topN: Int = 3,
+)
+
+@Serializable
+data class InsightCfg(
+    @SerialName("counters_per_enemy") val countersPerEnemy: Int = 3,
+    @SerialName("avoid_per_enemy") val avoidPerEnemy: Int = 2,
+    @SerialName("heavy_damage_count") val heavyDamageCount: Int = 3,
 )

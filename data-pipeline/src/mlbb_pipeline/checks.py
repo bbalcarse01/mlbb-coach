@@ -72,3 +72,23 @@ def run_checks(heroes: S.HeroesFile, stats: S.StatsFile, matchups: S.MatchupsFil
             errors.append(f"lane pool {lane!r} has only {len(members)} heroes")
 
     return errors, warnings
+
+
+def check_rank(r: S.RankData, ids: set[int], cfg: dict) -> list[str]:
+    """Errors for one extra rank bracket (that bracket is then kept from the previous run)."""
+    c = cfg["checks"]
+    errors = []
+    lo, hi = c["win_rate_range"]
+    if len(r.stats) < c["min_heroes"]:
+        errors.append(f"{r.name}: only {len(r.stats)} hero stats")
+    if sum(1 for s in r.stats if not lo <= s.win_rate <= hi) > 3:
+        errors.append(f"{r.name}: win rates out of range")
+    if r.stats and all(s.win_rate == r.stats[0].win_rate for s in r.stats):
+        errors.append(f"{r.name}: all win rates identical")
+    if {s.hero_id for s in r.stats} - ids:
+        errors.append(f"{r.name}: unknown hero ids in stats")
+    if len(r.matchups) < c["min_matchups"]:
+        errors.append(f"{r.name}: only {len(r.matchups)} matchups")
+    if len(r.pairs) < c["min_synergy_pairs"]:
+        errors.append(f"{r.name}: only {len(r.pairs)} synergy pairs")
+    return errors

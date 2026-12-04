@@ -56,9 +56,9 @@ class RecommenderTest {
         assertEquals(3, recs.first().hero.id)
         val rookie = recs.first { it.hero.id == 3 }
         assertEquals((0.03 + 0.01) / 2 / 0.03, rookie.score.counter, 1e-9)
-        assertTrue(rookie.reasons.first().startsWith("counters Ling and Fanny"))
+        assertTrue(rookie.reasons.first().startsWith("counters Ling & Fanny"))
         val brute = recs.first { it.hero.id == 1 }
-        assertTrue(brute.warnings.any { it.startsWith("countered by Ling") })
+        assertTrue(brute.warnings.any { it.startsWith("weak vs Ling") })
     }
 
     @Test fun `unknown matchups count as neutral`() {
@@ -71,7 +71,7 @@ class RecommenderTest {
         val withSyn = Recommender(TestData.data(synergy = pairs), cfg).recommend(exp.copy(allyPicks = listOf(14)))
         val brute = withSyn.first { it.hero.id == 1 }
         assertEquals(1.0, brute.score.synergy, 1e-9)
-        assertTrue(brute.reasons.any { it == "pairs well with Tank" })
+        assertTrue(brute.reasons.any { it == "combos with Tank" })
 
         val noSyn = Recommender(TestData.data(synergy = null), cfg).recommend(exp.copy(allyPicks = listOf(14)))
         assertTrue(noSyn.all { it.score.synergy == 0.0 })
@@ -83,14 +83,14 @@ class RecommenderTest {
         val recs = Recommender(TestData.data(), cfg).recommend(state)
         assertEquals(2, recs.first().hero.id)
         val witch = recs.first()
-        assertTrue(witch.reasons.contains("team lacks magic damage"))
+        assertTrue(witch.reasons.contains("adds magic dmg"))
         assertEquals(cfg.compFit.magicBonus, witch.score.compFit, 1e-9)
     }
 
     @Test fun `comp fit penalises stacking magic damage`() {
         val state = exp.copy(allyPicks = listOf(15, 16, 17))
         val witch = Recommender(TestData.data(), cfg).recommend(state).first { it.hero.id == 2 }
-        assertTrue(witch.warnings.contains("team already has a lot of magic damage"))
+        assertTrue(witch.warnings.contains("too much magic dmg"))
         assertTrue(witch.score.compFit < 0.5)
     }
 
@@ -124,12 +124,21 @@ class RecommenderTest {
 
     @Test fun `falls back to a generic reason when nothing stands out`() {
         val recs = Recommender(TestData.data(stats = listOf(stat(3, 0.50))), cfg).recommend(exp)
-        assertEquals(listOf("solid Exp Lane pick"), recs.first { it.hero.id == 3 }.reasons)
+        assertEquals(listOf("safe Exp Lane pick"), recs.first { it.hero.id == 3 }.reasons)
     }
 
     @Test fun `reason line reads naturally`() {
         val data = TestData.data(matchups = listOf(Matchup(2, 10, 0.03), Matchup(2, 11, 0.02)))
         val witch = Recommender(data, cfg).recommend(exp.copy(enemyPicks = listOf(10, 11), allyPicks = listOf(13))).first { it.hero.id == 2 }
-        assertTrue(witch.reasonLine, witch.reasonLine.startsWith("counters Ling and Fanny, team lacks magic damage"))
+        assertTrue(witch.reasonLine, witch.reasonLine.startsWith("counters Ling & Fanny · adds magic dmg"))
+    }
+
+    @Test fun `all-lanes advice puts my lane first then open lanes`() {
+        val r = Recommender(TestData.data(), cfg)
+        val all = r.recommendAllLanes(exp.copy(allyPicks = listOf(14)))   // Tank -> roam covered
+        assertEquals(com.dean.mlbbcoach.data.Lane.EXP, all.first().lane)
+        assertEquals(com.dean.mlbbcoach.data.Lane.ROAM, all.last().lane)
+        assertTrue(!all.last().open)
+        assertEquals(5, all.size)
     }
 }

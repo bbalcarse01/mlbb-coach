@@ -2,14 +2,18 @@
   "bracket": {
     "name": "Mythical Glory+",
     "official_bigrank": "9",
-    "hub_rank": "mythical_glory"
+    "hub_rank": "mythical_glory",
+    "key": "glory"
   },
   "period_days": 7,
   "official": {
     "rank_page": "https://www.mobilelegends.com/rank",
     "api_base": "https://api.gms.moontontech.com/api/gms/source/2669606",
     "heroes_source": "2756564",
-    "rank_source_by_period": { "1": "2756567", "7": "2756569" },
+    "rank_source_by_period": {
+      "1": "2756567",
+      "7": "2756569"
+    },
     "page_size": 20,
     "request_delay_s": 1.0,
     "timeout_s": 60
@@ -22,24 +26,76 @@
     "max_builds_per_hero": 3
   },
   "lanes": {
-    "official": { "Exp Lane": "exp", "Gold Lane": "gold", "Mid Lane": "mid", "Jungling": "jungle", "Roaming": "roam" },
-    "hub": { "EXP": "exp", "GOLD": "gold", "MID": "mid", "JUNGLE": "jungle", "ROAM": "roam" }
+    "official": {
+      "Exp Lane": "exp",
+      "Gold Lane": "gold",
+      "Mid Lane": "mid",
+      "Jungling": "jungle",
+      "Roaming": "roam"
+    },
+    "hub": {
+      "EXP": "exp",
+      "GOLD": "gold",
+      "MID": "mid",
+      "JUNGLE": "jungle",
+      "ROAM": "roam"
+    }
   },
   "tags": {
-    "frontline_roles": ["Tank", "Fighter"],
-    "cc_specialities": ["Crowd Control", "Control", "Initiator"],
-    "sustain_specialities": ["Regen"],
-    "magic_roles": ["Mage"],
-    "magic_specialities": ["Magic Damage"],
-    "mixed_specialities": ["Mixed Damage"]
+    "frontline_roles": [
+      "Tank",
+      "Fighter"
+    ],
+    "cc_specialities": [
+      "Crowd Control",
+      "Control",
+      "Initiator"
+    ],
+    "sustain_specialities": [
+      "Regen"
+    ],
+    "magic_roles": [
+      "Mage"
+    ],
+    "magic_specialities": [
+      "Magic Damage"
+    ],
+    "mixed_specialities": [
+      "Mixed Damage"
+    ]
   },
   "checks": {
     "min_heroes": 120,
-    "max_hero_drop_ratio": 0.10,
-    "win_rate_range": [0.30, 0.75],
+    "max_hero_drop_ratio": 0.1,
+    "win_rate_range": [
+      0.3,
+      0.75
+    ],
     "min_matchups": 400,
     "min_synergy_pairs": 200,
     "min_pool_size": 8,
     "min_build_coverage": 0.85
-  }
+  },
+  "extra_brackets": [
+    {
+      "key": "epic",
+      "name": "Epic",
+      "official_bigrank": "5"
+    },
+    {
+      "key": "legend",
+      "name": "Legend",
+      "official_bigrank": "6"
+    },
+    {
+      "key": "mythic",
+      "name": "Mythic",
+      "official_bigrank": "7"
+    },
+    {
+      "key": "honor",
+      "name": "Mythical Honor",
+      "official_bigrank": "8"
+    }
+  ]
 }

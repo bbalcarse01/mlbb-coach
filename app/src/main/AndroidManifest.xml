@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Ban-safety: this app never uses SYSTEM_ALERT_WINDOW, AccessibilityService or input injection.
-  Phase 3 will add only FOREGROUND_SERVICE_MEDIA_PROJECTION + POST_NOTIFICATIONS.
+  Ban-safety: this app never uses SYSTEM_ALERT_WINDOW (overlays), AccessibilityService or input injection.
+  Recording mode uses only Android's standard screen capture (MediaProjection) in a foreground service,
+  and shows advice as ordinary notifications + voice. The app can also be opened in HyperOS's own
+  floating window (a system multi-window feature the user starts); that is not an app overlay.
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Lets the app ask HyperOS not to kill it in the background (only when you tap the button). -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
     <application
         android:label="@string/app_name"
@@ -12,11 +19,19 @@
         android:allowBackup="false">
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:resizeableActivity="true"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|density|keyboardHidden|uiMode">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <service
+            android:name=".capture.DraftCaptureService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
     </application>
 </manifest>

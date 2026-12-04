@@ -35,9 +35,13 @@ class DataRepository(private val context: Context) {
         CoachData.json.decodeFromString(SourceConfig.serializer(), text).base_url.trimEnd('/') + "/"
     }
 
+    /** Downloaded data from before per-rank stats existed has no ranks.json: use the copy bundled in the APK. */
+    private fun ranksFallback(name: String): String? =
+        if (name == CoachData.RANKS) runCatching { readAsset(name) }.getOrNull() else null
+
     /** Load whatever is on the phone. Never touches the network. */
     suspend fun loadLocal(): Pair<CoachData, String> = withContext(Dispatchers.IO) {
-        runCatching { CoachData.parse { name -> File(cacheDir, name).takeIf { it.exists() }?.readText() } to "downloaded" }
+        runCatching { CoachData.parse { name -> File(cacheDir, name).takeIf { it.exists() }?.readText() ?: ranksFallback(name) } to "downloaded" }
             .getOrElse { CoachData.parse(::readAsset) to "bundled with app" }
     }
 
@@ -47,7 +51,8 @@ class DataRepository(private val context: Context) {
             val manifestText = download(CoachData.MANIFEST).decodeToString()
             val manifest = CoachData.json.decodeFromString(Manifest.serializer(), manifestText)
             val local = localManifest()
-            if (local != null && local.generatedAt == manifest.generatedAt) return@withContext RefreshResult.UpToDate
+            // ISO timestamps compare as text. Never replace newer data (e.g. bundled in a new APK) with older.
+            if (local != null && local.generatedAt >= manifest.generatedAt) return@withContext RefreshResult.UpToDate
 
             val tmp = File(context.cacheDir, "data-download").apply { deleteRecursively(); mkdirs() }
             for ((name, entry) in manifest.files) {
@@ -59,7 +64,7 @@ class DataRepository(private val context: Context) {
             }
             File(tmp, CoachData.MANIFEST).writeText(manifestText)
             // Parse everything before swapping: throws if any file is invalid.
-            val data = CoachData.parse { n -> File(tmp, n).takeIf { it.exists() }?.readText() }
+            val data = CoachData.parse { n -> File(tmp, n).takeIf { it.exists() }?.readText() ?: ranksFallback(n) }
 
             cacheDir.deleteRecursively()
             if (!tmp.renameTo(cacheDir)) {

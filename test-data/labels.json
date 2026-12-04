@@ -1,0 +1,36 @@
+{
+  "_comment": "Correct answers for each screenshot. bans: 10 hero slugs (0-4 your team, 5-9 enemy); \"\" = empty slot (must read as empty); null = hidden/covered (any answer except a wrong hero is fine). my_row: your row 0-4 on the left. phase: ban | ally_pick | enemy_pick | done | unknown. banners: hero name banners visible on screen.",
+  "games": {
+    "game01": {
+      "my_row": 4,
+      "my_lane": "exp",
+      "bans": ["sun", "masha", "floryn", "marcel", "freya", "minotaur", "rafaela", "estes", "floryn", "sun"]
+    },
+    "game02": {
+      "my_row": 1,
+      "my_lane": "exp",
+      "bans": ["marcel", "sun", "floryn", "masha", "freya", "masha", "estes", "dyrroth", "hirara", "kaja"]
+    }
+  },
+  "shots": {
+    "game01_shot01.jpg": { "phase": "ally_pick", "my_turn": true, "bans_override": { "0": null, "1": null, "7": null, "8": null, "9": null } },
+    "game01_shot02.jpg": { "phase": "ally_pick", "my_turn": true },
+    "game01_shot03.jpg": { "phase": "enemy_pick" },
+    "game01_shot04.jpg": { "phase": "enemy_pick", "banners": [{ "hero": "granger", "side": "enemy", "slot": 4 }] },
+    "game01_shot05.jpg": { "phase": "ally_pick" },
+    "game01_shot06.jpg": { "phase": "ally_pick" },
+    "game02_shot01.jpg": { "phase": "done", "final_lane": "exp" },
+    "game02_shot02.jpg": { "phase": "ally_pick", "my_turn": false },
+    "game02_shot03.jpg": { "phase": "ally_pick" },
+    "game02_shot04.jpg": { "phase": "enemy_pick", "my_turn": false },
+    "game02_shot05.jpg": { "phase": "enemy_pick" },
+    "game02_shot06.jpg": { "phase": "unknown", "banners": [{ "hero": "brody", "side": "ally", "slot": 3 }] },
+    "game02_shot07.jpg": { "phase": "ally_pick" },
+    "game02_shot08.jpg": { "phase": "ally_pick" },
+    "game02_shot09.jpg": { "phase": "ally_pick", "my_turn": true },
+    "game02_shot10.jpg": { "phase": "ally_pick", "my_turn": true },
+    "game02_shot11.jpg": { "phase": "enemy_pick" },
+    "game02_shot12.jpg": { "phase": "ban", "bans_override": { "3": "", "5": "", "6": "" } },
+    "game02_shot13.jpg": { "phase": "ban", "bans_override": { "3": "", "5": "", "6": "" } }
+  }
+}

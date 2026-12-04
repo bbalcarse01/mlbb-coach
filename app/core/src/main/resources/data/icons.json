@@ -1,0 +1,16 @@
+{
+  "_comment": "Where item / emblem / spell / talent pictures come from. URL = base + slug + .png. Slug = lowercase name, apostrophes removed, other symbols -> '-'. Add an entry to 'overrides' (exact name -> slug) if a picture is missing after a patch.",
+  "base": {
+    "item": "https://mlbbhub.com/images/items/",
+    "spell": "https://mlbbhub.com/images/spells/",
+    "emblem": "https://mlbbhub.com/images/emblems/",
+    "talent": "https://mlbbhub.com/images/talents/"
+  },
+  "emblem_strip_suffix": " Emblem",
+  "overrides": {
+    "emblem": { "Basic Common": "common" },
+    "item": {},
+    "spell": {},
+    "talent": {}
+  }
+}

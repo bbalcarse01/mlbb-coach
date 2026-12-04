@@ -139,6 +139,36 @@ data class RolePoolsFile(
     val classes: Map<String, List<Int>> = emptyMap(),
 )
 
+/** Rank brackets the app can score for (the official site's rank filter). Never All-Ranks. */
+enum class Rank(val id: String, val label: String) {
+    EPIC("epic", "Epic"),
+    LEGEND("legend", "Legend"),
+    MYTHIC("mythic", "Mythic"),
+    HONOR("honor", "Honor"),
+    GLORY("glory", "Glory+ / Immortal");
+
+    companion object {
+        fun fromId(id: String?): Rank? = entries.firstOrNull { it.id == id }
+    }
+}
+
+@Serializable
+data class RankData(
+    val key: String,
+    val name: String,
+    @SerialName("fetched_at") val fetchedAt: String,
+    val stats: List<HeroStat>,
+    val matchups: List<Matchup>,
+    val pairs: List<SynergyPair>,
+)
+
+@Serializable
+data class RanksFile(
+    @SerialName("schema_version") val schemaVersion: Int,
+    @SerialName("generated_at") val generatedAt: String,
+    val ranks: List<RankData>,
+)
+
 @Serializable
 data class FileEntry(val sha256: String, val bytes: Long)
 

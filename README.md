@@ -13,7 +13,10 @@ MLBB draft, using Mythical Glory+ data. See [CLAUDE.md](CLAUDE.md) for the full 
 
 ## Status
 - Phase 0 (data pipeline) — done.
-- Phase 1 (manual-entry screen + recommender) — code done; recommender tests pass. App screen not yet run on a phone.
+- Phase 1 (manual-entry screen + recommender) — done, runs on the phone.
+- Phase 2 (screen recognition) — engine done: 100% on the 19 labelled screenshots (bans, your row, lane,
+  phase, pick banners, your turn). "Read draft screenshot" button in the app. Picks are read from the
+  hero-name banner at lock-in; skinned portraits are not recognised yet.
 
 ## Running the recommender tests
 Needs only Java 17 (Android Studio's bundled one works):

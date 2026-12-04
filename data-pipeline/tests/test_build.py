@@ -13,6 +13,14 @@ def offline(monkeypatch, official, cfg):
     # Relax size checks: fixtures only hold 12 heroes.
     cfg["checks"].update(min_heroes=10, min_matchups=50, min_synergy_pairs=20, min_pool_size=1)
     monkeypatch.setattr(build, "load_config", lambda: cfg)
+    # Pretend Mythic (bigrank 7) returned the same records, relabelled.
+    import copy
+    def relabel(recs, br):
+        recs = copy.deepcopy(recs)
+        for r in recs:
+            r["data"]["bigrank"] = br
+        return recs
+    official["extra"] = {"mythic": (relabel(official["mt0"], "7"), relabel(official["mt1"], "7"))}
     state = {"official": official}
     monkeypatch.setattr(build, "fetch_official", lambda c: state["official"])
     page = mlbbhub.parse_hero_page(load("hub_hero_masha.html"))
@@ -32,6 +40,18 @@ def test_full_run_writes_valid_files(tmp_path, offline):
     assert stats["bracket"] == "Mythical Glory+"
     manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
     assert set(manifest["files"]) == names - {"manifest.json"}
+    ranks = json.loads((tmp_path / "ranks.json").read_text(encoding="utf-8"))
+    assert [r["key"] for r in ranks["ranks"]] == ["mythic"]
+
+
+def test_bad_rank_data_reuses_previous_rank(tmp_path, offline):
+    assert build.main(["--out", str(tmp_path), "--builds", "force"]) == 0
+    good = json.loads((tmp_path / "ranks.json").read_text(encoding="utf-8"))["ranks"]
+    for r in offline["official"]["extra"]["mythic"][0]:
+        r["data"]["bigrank"] = "101"        # All-Ranks sneaks in -> refused, previous Mythic kept
+        r["data"]["main_hero_win_rate"] = 0.9
+    assert build.main(["--out", str(tmp_path)]) == 0
+    assert json.loads((tmp_path / "ranks.json").read_text(encoding="utf-8"))["ranks"] == good
 
 
 def test_second_run_without_changes_writes_nothing(tmp_path, offline):

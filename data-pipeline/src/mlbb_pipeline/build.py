@@ -23,7 +23,7 @@ from pydantic import BaseModel, ValidationError
 
 from . import schema as S
 from . import transform as T
-from .checks import run_checks
+from .checks import check_rank, run_checks
 from .config import DEFAULT_OUT, load_config, load_overrides
 
 FILES = {
@@ -33,6 +33,7 @@ FILES = {
     "synergy.json": S.SynergyFile,
     "builds.json": S.BuildsFile,
     "role_pools.json": S.RolePoolsFile,
+    "ranks.json": S.RanksFile,
 }
 
 
@@ -82,7 +83,14 @@ def fetch_official(cfg: dict) -> dict | None:
             log("  official: Glory+ compatibility (match_type 1)")
             mt1 = c.rank_records(1)
             log(f"    {len(mt1)} records")
-        return {"heroes": heroes, "mt0": mt0, "mt1": mt1}
+            extra = {}
+            for b in cfg.get("extra_brackets", []):
+                try:
+                    log(f"  official: {b['name']} counters + compatibility")
+                    extra[b["key"]] = (c.rank_records(0, b["official_bigrank"]), c.rank_records(1, b["official_bigrank"]))
+                except Exception as e:  # noqa: BLE001 - one rank failing keeps that rank's previous data
+                    log(f"    {b['name']} FAILED: {e}")
+        return {"heroes": heroes, "mt0": mt0, "mt1": mt1, "extra": extra}
     except Exception as e:  # noqa: BLE001 - any failure means "use fallback"
         log(f"  official source FAILED: {e}")
         traceback.print_exc()
@@ -196,6 +204,36 @@ def main(argv: list[str] | None = None) -> int:
             synergy = prev.get("synergy.json")  # type: ignore[assignment]
             warnings.append("matchups/synergy reused from previous run (official source failed)")
 
+        # ---- other rank brackets (Epic .. Mythical Honor) ----
+        prev_ranks: S.RanksFile | None = prev.get("ranks.json")  # type: ignore[assignment]
+        prev_by_key = {r.key: r for r in (prev_ranks.ranks if prev_ranks else [])}
+        ids = {h.id for h in heroes.heroes}
+        rank_list: list[S.RankData] = []
+        for b in cfg.get("extra_brackets", []):
+            got = (off or {}).get("extra", {}).get(b["key"])
+            new = None
+            if got:
+                try:
+                    bcfg = {**cfg, "bracket": {**cfg["bracket"], **b}}
+                    st, fetched = T.stats_from_official(got[0], bcfg)
+                    new = S.RankData(key=b["key"], name=b["name"], fetched_at=fetched, stats=st,
+                                     matchups=T.matchups_from_official(got[0], bcfg),
+                                     pairs=T.synergy_from_official(got[1], bcfg))
+                    errs = check_rank(new, ids, cfg)
+                    if errs:
+                        warnings.extend(errs)
+                        new = None
+                except (ValidationError, ValueError) as e:
+                    warnings.append(f"{b['name']}: {e}")
+                    new = None
+            if new is None and b["key"] in prev_by_key:
+                warnings.append(f"{b['name']} data reused from previous run")
+                new = prev_by_key[b["key"]]
+            if new is not None:
+                rank_list.append(new)
+        ranks = S.RanksFile(generated_at=now, source="mobilelegends.com", period_days=cfg["period_days"],
+                            ranks=rank_list) if rank_list else None
+
         lanes, classes = T.role_pools(heroes.heroes, builds.heroes)
         pools = S.RolePoolsFile(generated_at=now, source="generated", lanes=lanes, classes=classes)
 
@@ -222,6 +260,9 @@ def main(argv: list[str] | None = None) -> int:
              "builds.json": dump(builds), "role_pools.json": dump(pools)}
     if synergy is not None:
         texts["synergy.json"] = dump(synergy)
+    if ranks is not None:
+        # compact (no indent): ~4x the size of the Glory files otherwise
+        texts["ranks.json"] = json.dumps(ranks.model_dump(mode="json"), ensure_ascii=False, separators=(",", ":")) + "\n"
 
     if not content_changed(texts, out):
         log("No data changes since last run; nothing written.")
