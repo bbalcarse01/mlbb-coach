@@ -142,3 +142,4 @@ open a GitHub issue instead of committing bad data.
 - Explain steps plainly; Dean is an engineer but not an Android developer.
 - Keep tunable numbers (weights, crop coordinates, thresholds) in config files, not code.
 - MLBB UI changes after patches: recalibrating `layout_config.json` must not need a code change.
+- Every new APK: send it with SendUserFile AND publish it as a GitHub release (`gh release create vX.Y.Z <apk>`), then give Dean the download link to share. Always-latest page: https://github.com/bbalcarse01/mlbb-coach/releases/latest
