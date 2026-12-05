@@ -1,941 +1,941 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T00:49:37Z",
+ "generated_at": "2026-12-05T23:57:10Z",
  "source": "mobilelegends.com",
  "bracket": "Mythical Glory+",
  "period_days": 7,
  "patch": "2.2.23",
- "fetched_at": "2026-12-04T18:41:06.976000Z",
+ "fetched_at": "2026-12-05T20:11:06.710000Z",
  "stats": [
   {
    "hero_id": 1,
-   "win_rate": 0.500494,
-   "pick_rate": 0.013776,
-   "ban_rate": 0.01724,
+   "win_rate": 0.500829,
+   "pick_rate": 0.013805,
+   "ban_rate": 0.017335,
    "sample_size": null
   },
   {
    "hero_id": 2,
-   "win_rate": 0.451727,
-   "pick_rate": 0.003376,
-   "ban_rate": 0.00158,
+   "win_rate": 0.452157,
+   "pick_rate": 0.003386,
+   "ban_rate": 0.001591,
    "sample_size": null
   },
   {
    "hero_id": 3,
-   "win_rate": 0.534887,
-   "pick_rate": 0.009031,
-   "ban_rate": 0.159618,
+   "win_rate": 0.5347,
+   "pick_rate": 0.009035,
+   "ban_rate": 0.163054,
    "sample_size": null
   },
   {
    "hero_id": 4,
-   "win_rate": 0.501533,
-   "pick_rate": 0.008598,
-   "ban_rate": 0.079196,
+   "win_rate": 0.501105,
+   "pick_rate": 0.008491,
+   "ban_rate": 0.078876,
    "sample_size": null
   },
   {
    "hero_id": 5,
-   "win_rate": 0.453625,
-   "pick_rate": 0.009169,
-   "ban_rate": 0.009889,
+   "win_rate": 0.454028,
+   "pick_rate": 0.009181,
+   "ban_rate": 0.01001,
    "sample_size": null
   },
   {
    "hero_id": 6,
-   "win_rate": 0.451101,
-   "pick_rate": 0.017125,
-   "ban_rate": 0.055421,
+   "win_rate": 0.450987,
+   "pick_rate": 0.017165,
+   "ban_rate": 0.056272,
    "sample_size": null
   },
   {
    "hero_id": 7,
-   "win_rate": 0.495178,
-   "pick_rate": 0.003555,
-   "ban_rate": 0.001244,
+   "win_rate": 0.494688,
+   "pick_rate": 0.003534,
+   "ban_rate": 0.001251,
    "sample_size": null
   },
   {
    "hero_id": 8,
-   "win_rate": 0.48933,
+   "win_rate": 0.490191,
    "pick_rate": 0.009092,
-   "ban_rate": 0.065989,
+   "ban_rate": 0.067936,
    "sample_size": null
   },
   {
    "hero_id": 9,
-   "win_rate": 0.495451,
-   "pick_rate": 0.003308,
-   "ban_rate": 0.007307,
+   "win_rate": 0.496197,
+   "pick_rate": 0.003318,
+   "ban_rate": 0.007376,
    "sample_size": null
   },
   {
    "hero_id": 10,
-   "win_rate": 0.411452,
-   "pick_rate": 0.006914,
-   "ban_rate": 0.018361,
+   "win_rate": 0.414734,
+   "pick_rate": 0.007001,
+   "ban_rate": 0.018705,
    "sample_size": null
   },
   {
    "hero_id": 11,
-   "win_rate": 0.514202,
-   "pick_rate": 0.005101,
-   "ban_rate": 0.001587,
+   "win_rate": 0.514872,
+   "pick_rate": 0.005036,
+   "ban_rate": 0.001574,
    "sample_size": null
   },
   {
    "hero_id": 12,
-   "win_rate": 0.54923,
-   "pick_rate": 0.010508,
-   "ban_rate": 0.007058,
+   "win_rate": 0.549616,
+   "pick_rate": 0.01062,
+   "ban_rate": 0.007574,
    "sample_size": null
   },
   {
    "hero_id": 13,
-   "win_rate": 0.501153,
-   "pick_rate": 0.008909,
-   "ban_rate": 0.004109,
+   "win_rate": 0.50144,
+   "pick_rate": 0.008874,
+   "ban_rate": 0.004134,
    "sample_size": null
   },
   {
    "hero_id": 14,
-   "win_rate": 0.534933,
-   "pick_rate": 0.007662,
-   "ban_rate": 0.080797,
+   "win_rate": 0.534584,
+   "pick_rate": 0.007607,
+   "ban_rate": 0.079812,
    "sample_size": null
   },
   {
    "hero_id": 15,
-   "win_rate": 0.503101,
-   "pick_rate": 0.016319,
-   "ban_rate": 0.322211,
+   "win_rate": 0.503735,
+   "pick_rate": 0.016265,
+   "ban_rate": 0.320489,
    "sample_size": null
   },
   {
    "hero_id": 16,
-   "win_rate": 0.449868,
-   "pick_rate": 0.003285,
-   "ban_rate": 0.002517,
+   "win_rate": 0.450097,
+   "pick_rate": 0.00335,
+   "ban_rate": 0.002551,
    "sample_size": null
   },
   {
    "hero_id": 17,
-   "win_rate": 0.429943,
-   "pick_rate": 0.007681,
-   "ban_rate": 0.016981,
+   "win_rate": 0.429706,
+   "pick_rate": 0.007669,
+   "ban_rate": 0.017106,
    "sample_size": null
   },
   {
    "hero_id": 18,
-   "win_rate": 0.483225,
-   "pick_rate": 0.009279,
-   "ban_rate": 0.005805,
+   "win_rate": 0.483182,
+   "pick_rate": 0.009234,
+   "ban_rate": 0.005784,
    "sample_size": null
   },
   {
    "hero_id": 19,
-   "win_rate": 0.537312,
-   "pick_rate": 0.012955,
-   "ban_rate": 0.107368,
+   "win_rate": 0.537609,
+   "pick_rate": 0.012904,
+   "ban_rate": 0.107914,
    "sample_size": null
   },
   {
    "hero_id": 20,
-   "win_rate": 0.528116,
-   "pick_rate": 0.000878,
-   "ban_rate": 0.001603,
+   "win_rate": 0.527743,
+   "pick_rate": 0.000875,
+   "ban_rate": 0.0016,
    "sample_size": null
   },
   {
    "hero_id": 21,
-   "win_rate": 0.482143,
-   "pick_rate": 0.007644,
-   "ban_rate": 0.006047,
+   "win_rate": 0.4817,
+   "pick_rate": 0.007725,
+   "ban_rate": 0.006126,
    "sample_size": null
   },
   {
    "hero_id": 22,
-   "win_rate": 0.524368,
-   "pick_rate": 0.013089,
-   "ban_rate": 0.131525,
+   "win_rate": 0.525349,
+   "pick_rate": 0.013027,
+   "ban_rate": 0.134049,
    "sample_size": null
   },
   {
    "hero_id": 23,
-   "win_rate": 0.518747,
-   "pick_rate": 0.004514,
-   "ban_rate": 0.001523,
+   "win_rate": 0.519087,
+   "pick_rate": 0.004508,
+   "ban_rate": 0.001547,
    "sample_size": null
   },
   {
    "hero_id": 24,
-   "win_rate": 0.502827,
-   "pick_rate": 0.00246,
-   "ban_rate": 0.012532,
+   "win_rate": 0.502639,
+   "pick_rate": 0.002458,
+   "ban_rate": 0.012651,
    "sample_size": null
   },
   {
    "hero_id": 25,
-   "win_rate": 0.505907,
-   "pick_rate": 0.010383,
-   "ban_rate": 0.015233,
+   "win_rate": 0.505859,
+   "pick_rate": 0.010273,
+   "ban_rate": 0.01516,
    "sample_size": null
   },
   {
    "hero_id": 26,
-   "win_rate": 0.445883,
-   "pick_rate": 0.010263,
-   "ban_rate": 0.020494,
+   "win_rate": 0.445879,
+   "pick_rate": 0.010288,
+   "ban_rate": 0.020847,
    "sample_size": null
   },
   {
    "hero_id": 27,
-   "win_rate": 0.528262,
-   "pick_rate": 0.014714,
-   "ban_rate": 0.616701,
+   "win_rate": 0.527646,
+   "pick_rate": 0.014723,
+   "ban_rate": 0.618956,
    "sample_size": null
   },
   {
    "hero_id": 28,
-   "win_rate": 0.47915,
-   "pick_rate": 0.007606,
-   "ban_rate": 0.002072,
+   "win_rate": 0.47929,
+   "pick_rate": 0.007561,
+   "ban_rate": 0.002096,
    "sample_size": null
   },
   {
    "hero_id": 29,
-   "win_rate": 0.490328,
-   "pick_rate": 0.003669,
-   "ban_rate": 0.00152,
+   "win_rate": 0.490714,
+   "pick_rate": 0.00368,
+   "ban_rate": 0.001549,
    "sample_size": null
   },
   {
    "hero_id": 30,
-   "win_rate": 0.48474,
-   "pick_rate": 0.011197,
-   "ban_rate": 0.014147,
+   "win_rate": 0.484821,
+   "pick_rate": 0.011185,
+   "ban_rate": 0.014106,
    "sample_size": null
   },
   {
    "hero_id": 31,
-   "win_rate": 0.511425,
-   "pick_rate": 0.010948,
-   "ban_rate": 0.001626,
+   "win_rate": 0.510786,
+   "pick_rate": 0.01092,
+   "ban_rate": 0.001633,
    "sample_size": null
   },
   {
    "hero_id": 32,
-   "win_rate": 0.482229,
-   "pick_rate": 0.005323,
-   "ban_rate": 0.00779,
+   "win_rate": 0.482102,
+   "pick_rate": 0.005373,
+   "ban_rate": 0.007906,
    "sample_size": null
   },
   {
    "hero_id": 33,
-   "win_rate": 0.510131,
-   "pick_rate": 0.007968,
-   "ban_rate": 0.005914,
+   "win_rate": 0.510135,
+   "pick_rate": 0.007898,
+   "ban_rate": 0.005774,
    "sample_size": null
   },
   {
    "hero_id": 34,
-   "win_rate": 0.525168,
-   "pick_rate": 0.006137,
-   "ban_rate": 0.342859,
+   "win_rate": 0.525073,
+   "pick_rate": 0.006124,
+   "ban_rate": 0.345506,
    "sample_size": null
   },
   {
    "hero_id": 35,
-   "win_rate": 0.487639,
-   "pick_rate": 0.004409,
-   "ban_rate": 0.049016,
+   "win_rate": 0.488032,
+   "pick_rate": 0.004439,
+   "ban_rate": 0.050265,
    "sample_size": null
   },
   {
    "hero_id": 36,
-   "win_rate": 0.483208,
-   "pick_rate": 0.005037,
-   "ban_rate": 0.001277,
+   "win_rate": 0.483042,
+   "pick_rate": 0.005132,
+   "ban_rate": 0.001313,
    "sample_size": null
   },
   {
    "hero_id": 37,
-   "win_rate": 0.470774,
-   "pick_rate": 0.004083,
-   "ban_rate": 0.001053,
+   "win_rate": 0.471065,
+   "pick_rate": 0.004064,
+   "ban_rate": 0.00107,
    "sample_size": null
   },
   {
    "hero_id": 38,
-   "win_rate": 0.48542,
-   "pick_rate": 0.010209,
-   "ban_rate": 0.004039,
+   "win_rate": 0.485467,
+   "pick_rate": 0.010154,
+   "ban_rate": 0.004053,
    "sample_size": null
   },
   {
    "hero_id": 39,
-   "win_rate": 0.465277,
-   "pick_rate": 0.002325,
+   "win_rate": 0.464948,
+   "pick_rate": 0.002291,
    "ban_rate": 0.000513,
    "sample_size": null
   },
   {
    "hero_id": 40,
-   "win_rate": 0.497387,
-   "pick_rate": 0.006389,
-   "ban_rate": 0.006644,
+   "win_rate": 0.497268,
+   "pick_rate": 0.006409,
+   "ban_rate": 0.006734,
    "sample_size": null
   },
   {
    "hero_id": 41,
-   "win_rate": 0.442239,
-   "pick_rate": 0.003167,
-   "ban_rate": 0.001157,
+   "win_rate": 0.442086,
+   "pick_rate": 0.003172,
+   "ban_rate": 0.001174,
    "sample_size": null
   },
   {
    "hero_id": 42,
-   "win_rate": 0.486573,
-   "pick_rate": 0.006518,
-   "ban_rate": 0.008677,
+   "win_rate": 0.486544,
+   "pick_rate": 0.006489,
+   "ban_rate": 0.008749,
    "sample_size": null
   },
   {
    "hero_id": 43,
-   "win_rate": 0.533098,
-   "pick_rate": 0.005157,
-   "ban_rate": 0.001258,
+   "win_rate": 0.533092,
+   "pick_rate": 0.005135,
+   "ban_rate": 0.001278,
    "sample_size": null
   },
   {
    "hero_id": 44,
-   "win_rate": 0.460336,
-   "pick_rate": 0.003142,
-   "ban_rate": 0.005187,
+   "win_rate": 0.459816,
+   "pick_rate": 0.003159,
+   "ban_rate": 0.005253,
    "sample_size": null
   },
   {
    "hero_id": 45,
-   "win_rate": 0.573695,
-   "pick_rate": 0.005777,
-   "ban_rate": 0.007628,
+   "win_rate": 0.57338,
+   "pick_rate": 0.005781,
+   "ban_rate": 0.007772,
    "sample_size": null
   },
   {
    "hero_id": 46,
-   "win_rate": 0.510765,
-   "pick_rate": 0.004243,
-   "ban_rate": 0.000874,
+   "win_rate": 0.510329,
+   "pick_rate": 0.004254,
+   "ban_rate": 0.000878,
    "sample_size": null
   },
   {
    "hero_id": 47,
-   "win_rate": 0.421535,
-   "pick_rate": 0.004949,
-   "ban_rate": 0.00168,
+   "win_rate": 0.421642,
+   "pick_rate": 0.004942,
+   "ban_rate": 0.001693,
    "sample_size": null
   },
   {
    "hero_id": 48,
-   "win_rate": 0.559181,
-   "pick_rate": 0.002765,
-   "ban_rate": 0.059262,
+   "win_rate": 0.558975,
+   "pick_rate": 0.002766,
+   "ban_rate": 0.059992,
    "sample_size": null
   },
   {
    "hero_id": 49,
-   "win_rate": 0.469897,
-   "pick_rate": 0.002462,
-   "ban_rate": 0.001077,
+   "win_rate": 0.470627,
+   "pick_rate": 0.002465,
+   "ban_rate": 0.00109,
    "sample_size": null
   },
   {
    "hero_id": 50,
-   "win_rate": 0.515968,
-   "pick_rate": 0.002686,
-   "ban_rate": 0.001375,
+   "win_rate": 0.51627,
+   "pick_rate": 0.002685,
+   "ban_rate": 0.001393,
    "sample_size": null
   },
   {
    "hero_id": 51,
-   "win_rate": 0.467866,
-   "pick_rate": 0.004608,
-   "ban_rate": 0.025494,
+   "win_rate": 0.467897,
+   "pick_rate": 0.004647,
+   "ban_rate": 0.026094,
    "sample_size": null
   },
   {
    "hero_id": 52,
-   "win_rate": 0.468628,
-   "pick_rate": 0.002318,
-   "ban_rate": 0.000465,
+   "win_rate": 0.468373,
+   "pick_rate": 0.002312,
+   "ban_rate": 0.00047,
    "sample_size": null
   },
   {
    "hero_id": 53,
-   "win_rate": 0.486687,
-   "pick_rate": 0.021098,
-   "ban_rate": 0.063424,
+   "win_rate": 0.486553,
+   "pick_rate": 0.02116,
+   "ban_rate": 0.064541,
    "sample_size": null
   },
   {
    "hero_id": 54,
-   "win_rate": 0.47661,
-   "pick_rate": 0.002648,
-   "ban_rate": 0.001509,
+   "win_rate": 0.476561,
+   "pick_rate": 0.002653,
+   "ban_rate": 0.001538,
    "sample_size": null
   },
   {
    "hero_id": 55,
-   "win_rate": 0.493814,
-   "pick_rate": 0.019071,
-   "ban_rate": 0.114379,
+   "win_rate": 0.493717,
+   "pick_rate": 0.019086,
+   "ban_rate": 0.114964,
    "sample_size": null
   },
   {
    "hero_id": 56,
-   "win_rate": 0.489634,
-   "pick_rate": 0.011848,
-   "ban_rate": 0.019323,
+   "win_rate": 0.489482,
+   "pick_rate": 0.011869,
+   "ban_rate": 0.019394,
    "sample_size": null
   },
   {
    "hero_id": 57,
-   "win_rate": 0.53389,
-   "pick_rate": 0.013834,
-   "ban_rate": 0.051061,
+   "win_rate": 0.534018,
+   "pick_rate": 0.013859,
+   "ban_rate": 0.052651,
    "sample_size": null
   },
   {
    "hero_id": 58,
-   "win_rate": 0.474159,
-   "pick_rate": 0.004506,
-   "ban_rate": 0.002132,
+   "win_rate": 0.474327,
+   "pick_rate": 0.004472,
+   "ban_rate": 0.002143,
    "sample_size": null
   },
   {
    "hero_id": 59,
-   "win_rate": 0.488838,
-   "pick_rate": 0.002807,
-   "ban_rate": 0.00141,
+   "win_rate": 0.489718,
+   "pick_rate": 0.002824,
+   "ban_rate": 0.001454,
    "sample_size": null
   },
   {
    "hero_id": 60,
-   "win_rate": 0.515173,
-   "pick_rate": 0.016836,
-   "ban_rate": 0.017494,
+   "win_rate": 0.515337,
+   "pick_rate": 0.016903,
+   "ban_rate": 0.017801,
    "sample_size": null
   },
   {
    "hero_id": 61,
-   "win_rate": 0.462847,
-   "pick_rate": 0.004057,
-   "ban_rate": 0.00096,
+   "win_rate": 0.462349,
+   "pick_rate": 0.004055,
+   "ban_rate": 0.000968,
    "sample_size": null
   },
   {
    "hero_id": 62,
-   "win_rate": 0.49604,
-   "pick_rate": 0.008382,
-   "ban_rate": 0.283806,
+   "win_rate": 0.496031,
+   "pick_rate": 0.008353,
+   "ban_rate": 0.280749,
    "sample_size": null
   },
   {
    "hero_id": 63,
-   "win_rate": 0.48361,
-   "pick_rate": 0.01341,
-   "ban_rate": 0.030396,
+   "win_rate": 0.483517,
+   "pick_rate": 0.013319,
+   "ban_rate": 0.029916,
    "sample_size": null
   },
   {
    "hero_id": 64,
-   "win_rate": 0.531378,
-   "pick_rate": 0.004464,
-   "ban_rate": 0.003879,
+   "win_rate": 0.530996,
+   "pick_rate": 0.004513,
+   "ban_rate": 0.003971,
    "sample_size": null
   },
   {
    "hero_id": 65,
-   "win_rate": 0.481147,
-   "pick_rate": 0.009345,
-   "ban_rate": 0.00141,
+   "win_rate": 0.480646,
+   "pick_rate": 0.009295,
+   "ban_rate": 0.001419,
    "sample_size": null
   },
   {
    "hero_id": 66,
-   "win_rate": 0.491817,
-   "pick_rate": 0.003113,
-   "ban_rate": 0.00062,
+   "win_rate": 0.492793,
+   "pick_rate": 0.003128,
+   "ban_rate": 0.000625,
    "sample_size": null
   },
   {
    "hero_id": 67,
-   "win_rate": 0.500672,
-   "pick_rate": 0.002876,
-   "ban_rate": 0.001935,
+   "win_rate": 0.501048,
+   "pick_rate": 0.002829,
+   "ban_rate": 0.001947,
    "sample_size": null
   },
   {
    "hero_id": 68,
-   "win_rate": 0.519564,
-   "pick_rate": 0.009139,
-   "ban_rate": 0.019807,
+   "win_rate": 0.51976,
+   "pick_rate": 0.009033,
+   "ban_rate": 0.019621,
    "sample_size": null
   },
   {
    "hero_id": 69,
-   "win_rate": 0.494313,
-   "pick_rate": 0.003672,
-   "ban_rate": 0.030995,
+   "win_rate": 0.494511,
+   "pick_rate": 0.0037,
+   "ban_rate": 0.031041,
    "sample_size": null
   },
   {
    "hero_id": 70,
-   "win_rate": 0.505519,
-   "pick_rate": 0.016688,
-   "ban_rate": 0.57206,
+   "win_rate": 0.505589,
+   "pick_rate": 0.016602,
+   "ban_rate": 0.572463,
    "sample_size": null
   },
   {
    "hero_id": 71,
-   "win_rate": 0.479962,
-   "pick_rate": 0.008123,
-   "ban_rate": 0.004807,
+   "win_rate": 0.479606,
+   "pick_rate": 0.00808,
+   "ban_rate": 0.004809,
    "sample_size": null
   },
   {
    "hero_id": 72,
-   "win_rate": 0.484563,
-   "pick_rate": 0.005474,
-   "ban_rate": 0.004617,
+   "win_rate": 0.484723,
+   "pick_rate": 0.005443,
+   "ban_rate": 0.004644,
    "sample_size": null
   },
   {
    "hero_id": 73,
-   "win_rate": 0.487142,
-   "pick_rate": 0.0021,
-   "ban_rate": 0.000478,
+   "win_rate": 0.48705,
+   "pick_rate": 0.002151,
+   "ban_rate": 0.00049,
    "sample_size": null
   },
   {
    "hero_id": 74,
-   "win_rate": 0.521187,
+   "win_rate": 0.521455,
    "pick_rate": 0.006096,
-   "ban_rate": 0.028302,
+   "ban_rate": 0.028569,
    "sample_size": null
   },
   {
    "hero_id": 75,
-   "win_rate": 0.512093,
-   "pick_rate": 0.008754,
-   "ban_rate": 0.018995,
+   "win_rate": 0.511872,
+   "pick_rate": 0.008764,
+   "ban_rate": 0.019057,
    "sample_size": null
   },
   {
    "hero_id": 76,
-   "win_rate": 0.5071,
-   "pick_rate": 0.001233,
-   "ban_rate": 0.003732,
+   "win_rate": 0.507942,
+   "pick_rate": 0.00122,
+   "ban_rate": 0.003743,
    "sample_size": null
   },
   {
    "hero_id": 77,
-   "win_rate": 0.498899,
-   "pick_rate": 0.015001,
-   "ban_rate": 0.056873,
+   "win_rate": 0.49858,
+   "pick_rate": 0.014994,
+   "ban_rate": 0.057412,
    "sample_size": null
   },
   {
    "hero_id": 78,
-   "win_rate": 0.551711,
-   "pick_rate": 0.006057,
-   "ban_rate": 0.046447,
+   "win_rate": 0.552091,
+   "pick_rate": 0.006032,
+   "ban_rate": 0.046927,
    "sample_size": null
   },
   {
    "hero_id": 79,
-   "win_rate": 0.43994,
-   "pick_rate": 0.01418,
-   "ban_rate": 0.011185,
+   "win_rate": 0.440194,
+   "pick_rate": 0.014258,
+   "ban_rate": 0.011378,
    "sample_size": null
   },
   {
    "hero_id": 80,
-   "win_rate": 0.511939,
-   "pick_rate": 0.0113,
-   "ban_rate": 0.013882,
+   "win_rate": 0.512061,
+   "pick_rate": 0.011398,
+   "ban_rate": 0.014073,
    "sample_size": null
   },
   {
    "hero_id": 81,
-   "win_rate": 0.46769,
-   "pick_rate": 0.008946,
-   "ban_rate": 0.014164,
+   "win_rate": 0.467436,
+   "pick_rate": 0.008927,
+   "ban_rate": 0.014326,
    "sample_size": null
   },
   {
    "hero_id": 82,
-   "win_rate": 0.499791,
-   "pick_rate": 0.00324,
-   "ban_rate": 0.000792,
+   "win_rate": 0.499669,
+   "pick_rate": 0.003236,
+   "ban_rate": 0.0008,
    "sample_size": null
   },
   {
    "hero_id": 83,
-   "win_rate": 0.488231,
-   "pick_rate": 0.005297,
-   "ban_rate": 0.01002,
+   "win_rate": 0.48837,
+   "pick_rate": 0.005271,
+   "ban_rate": 0.010086,
    "sample_size": null
   },
   {
    "hero_id": 84,
-   "win_rate": 0.517466,
-   "pick_rate": 0.00951,
-   "ban_rate": 0.007439,
+   "win_rate": 0.51728,
+   "pick_rate": 0.009463,
+   "ban_rate": 0.007495,
    "sample_size": null
   },
   {
    "hero_id": 85,
-   "win_rate": 0.512876,
-   "pick_rate": 0.011255,
-   "ban_rate": 0.010366,
+   "win_rate": 0.513041,
+   "pick_rate": 0.011245,
+   "ban_rate": 0.01044,
    "sample_size": null
   },
   {
    "hero_id": 86,
-   "win_rate": 0.477645,
-   "pick_rate": 0.005243,
-   "ban_rate": 0.00182,
+   "win_rate": 0.477391,
+   "pick_rate": 0.005428,
+   "ban_rate": 0.001908,
    "sample_size": null
   },
   {
    "hero_id": 87,
-   "win_rate": 0.455168,
-   "pick_rate": 0.000507,
-   "ban_rate": 0.000776,
+   "win_rate": 0.45412,
+   "pick_rate": 0.000524,
+   "ban_rate": 0.00079,
    "sample_size": null
   },
   {
    "hero_id": 88,
-   "win_rate": 0.58984,
-   "pick_rate": 0.006274,
-   "ban_rate": 0.640104,
+   "win_rate": 0.589721,
+   "pick_rate": 0.006253,
+   "ban_rate": 0.636056,
    "sample_size": null
   },
   {
    "hero_id": 89,
-   "win_rate": 0.471073,
-   "pick_rate": 0.001598,
-   "ban_rate": 0.000768,
+   "win_rate": 0.471288,
+   "pick_rate": 0.001612,
+   "ban_rate": 0.000784,
    "sample_size": null
   },
   {
    "hero_id": 90,
-   "win_rate": 0.505328,
-   "pick_rate": 0.006656,
-   "ban_rate": 0.00812,
+   "win_rate": 0.505673,
+   "pick_rate": 0.006696,
+   "ban_rate": 0.008322,
    "sample_size": null
   },
   {
    "hero_id": 91,
-   "win_rate": 0.506025,
-   "pick_rate": 0.007068,
-   "ban_rate": 0.001153,
+   "win_rate": 0.506043,
+   "pick_rate": 0.007097,
+   "ban_rate": 0.001172,
    "sample_size": null
   },
   {
    "hero_id": 92,
-   "win_rate": 0.522479,
-   "pick_rate": 0.015944,
-   "ban_rate": 0.366139,
+   "win_rate": 0.522594,
+   "pick_rate": 0.015898,
+   "ban_rate": 0.364694,
    "sample_size": null
   },
   {
    "hero_id": 93,
-   "win_rate": 0.490959,
-   "pick_rate": 0.009462,
-   "ban_rate": 0.072,
+   "win_rate": 0.490865,
+   "pick_rate": 0.009376,
+   "ban_rate": 0.070764,
    "sample_size": null
   },
   {
    "hero_id": 94,
-   "win_rate": 0.5002,
-   "pick_rate": 0.002386,
-   "ban_rate": 0.003424,
+   "win_rate": 0.5035,
+   "pick_rate": 0.00236,
+   "ban_rate": 0.003197,
    "sample_size": null
   },
   {
    "hero_id": 95,
-   "win_rate": 0.488253,
-   "pick_rate": 0.007992,
-   "ban_rate": 0.003334,
+   "win_rate": 0.488341,
+   "pick_rate": 0.007977,
+   "ban_rate": 0.003365,
    "sample_size": null
   },
   {
    "hero_id": 96,
-   "win_rate": 0.461906,
-   "pick_rate": 0.00141,
-   "ban_rate": 0.000384,
+   "win_rate": 0.461506,
+   "pick_rate": 0.001395,
+   "ban_rate": 0.000385,
    "sample_size": null
   },
   {
    "hero_id": 97,
-   "win_rate": 0.51592,
-   "pick_rate": 0.005066,
-   "ban_rate": 0.003174,
+   "win_rate": 0.515303,
+   "pick_rate": 0.005065,
+   "ban_rate": 0.003222,
    "sample_size": null
   },
   {
    "hero_id": 98,
-   "win_rate": 0.492961,
-   "pick_rate": 0.001455,
-   "ban_rate": 0.000652,
+   "win_rate": 0.493546,
+   "pick_rate": 0.001451,
+   "ban_rate": 0.000653,
    "sample_size": null
   },
   {
    "hero_id": 99,
-   "win_rate": 0.519164,
-   "pick_rate": 0.006347,
-   "ban_rate": 0.025529,
+   "win_rate": 0.519683,
+   "pick_rate": 0.006281,
+   "ban_rate": 0.024955,
    "sample_size": null
   },
   {
    "hero_id": 100,
-   "win_rate": 0.499994,
-   "pick_rate": 0.009969,
-   "ban_rate": 0.009857,
+   "win_rate": 0.500263,
+   "pick_rate": 0.009953,
+   "ban_rate": 0.009912,
    "sample_size": null
   },
   {
    "hero_id": 101,
-   "win_rate": 0.5121,
-   "pick_rate": 0.000773,
-   "ban_rate": 0.000264,
+   "win_rate": 0.512044,
+   "pick_rate": 0.000763,
+   "ban_rate": 0.000265,
    "sample_size": null
   },
   {
    "hero_id": 102,
-   "win_rate": 0.444271,
-   "pick_rate": 0.001766,
-   "ban_rate": 0.00198,
+   "win_rate": 0.446394,
+   "pick_rate": 0.001786,
+   "ban_rate": 0.002014,
    "sample_size": null
   },
   {
    "hero_id": 103,
-   "win_rate": 0.5013,
-   "pick_rate": 0.013222,
-   "ban_rate": 0.093163,
+   "win_rate": 0.501335,
+   "pick_rate": 0.013147,
+   "ban_rate": 0.091662,
    "sample_size": null
   },
   {
    "hero_id": 104,
-   "win_rate": 0.503492,
-   "pick_rate": 0.007589,
-   "ban_rate": 0.336618,
+   "win_rate": 0.503883,
+   "pick_rate": 0.007576,
+   "ban_rate": 0.33525,
    "sample_size": null
   },
   {
    "hero_id": 105,
-   "win_rate": 0.503579,
-   "pick_rate": 0.008488,
-   "ban_rate": 0.004414,
+   "win_rate": 0.503534,
+   "pick_rate": 0.00851,
+   "ban_rate": 0.004425,
    "sample_size": null
   },
   {
    "hero_id": 106,
-   "win_rate": 0.48547,
-   "pick_rate": 0.003085,
-   "ban_rate": 0.005026,
+   "win_rate": 0.485723,
+   "pick_rate": 0.003073,
+   "ban_rate": 0.005088,
    "sample_size": null
   },
   {
    "hero_id": 107,
-   "win_rate": 0.512565,
-   "pick_rate": 0.003923,
-   "ban_rate": 0.000858,
+   "win_rate": 0.512203,
+   "pick_rate": 0.003906,
+   "ban_rate": 0.00086,
    "sample_size": null
   },
   {
    "hero_id": 108,
-   "win_rate": 0.534006,
-   "pick_rate": 0.006061,
-   "ban_rate": 0.112871,
+   "win_rate": 0.534304,
+   "pick_rate": 0.005863,
+   "ban_rate": 0.105949,
    "sample_size": null
   },
   {
    "hero_id": 109,
-   "win_rate": 0.489419,
-   "pick_rate": 0.007515,
-   "ban_rate": 0.012969,
+   "win_rate": 0.489396,
+   "pick_rate": 0.007443,
+   "ban_rate": 0.013312,
    "sample_size": null
   },
   {
    "hero_id": 110,
-   "win_rate": 0.444829,
-   "pick_rate": 0.001755,
-   "ban_rate": 0.001028,
+   "win_rate": 0.444635,
+   "pick_rate": 0.001733,
+   "ban_rate": 0.001014,
    "sample_size": null
   },
   {
    "hero_id": 111,
-   "win_rate": 0.521149,
-   "pick_rate": 0.002511,
-   "ban_rate": 0.000753,
+   "win_rate": 0.521509,
+   "pick_rate": 0.002487,
+   "ban_rate": 0.00075,
    "sample_size": null
   },
   {
    "hero_id": 112,
-   "win_rate": 0.539432,
-   "pick_rate": 0.012617,
-   "ban_rate": 0.152658,
+   "win_rate": 0.539321,
+   "pick_rate": 0.01263,
+   "ban_rate": 0.154146,
    "sample_size": null
   },
   {
    "hero_id": 113,
-   "win_rate": 0.49942,
-   "pick_rate": 0.003426,
-   "ban_rate": 0.005307,
+   "win_rate": 0.499333,
+   "pick_rate": 0.00344,
+   "ban_rate": 0.005377,
    "sample_size": null
   },
   {
    "hero_id": 114,
-   "win_rate": 0.520952,
-   "pick_rate": 0.004029,
-   "ban_rate": 0.005315,
+   "win_rate": 0.520371,
+   "pick_rate": 0.003985,
+   "ban_rate": 0.005292,
    "sample_size": null
   },
   {
    "hero_id": 115,
-   "win_rate": 0.52886,
-   "pick_rate": 0.020049,
-   "ban_rate": 0.018633,
+   "win_rate": 0.528506,
+   "pick_rate": 0.020289,
+   "ban_rate": 0.019355,
    "sample_size": null
   },
   {
    "hero_id": 116,
-   "win_rate": 0.492001,
-   "pick_rate": 0.005862,
-   "ban_rate": 0.003117,
+   "win_rate": 0.49156,
+   "pick_rate": 0.005892,
+   "ban_rate": 0.003163,
    "sample_size": null
   },
   {
    "hero_id": 117,
-   "win_rate": 0.524698,
-   "pick_rate": 0.005839,
-   "ban_rate": 0.013057,
+   "win_rate": 0.524655,
+   "pick_rate": 0.005934,
+   "ban_rate": 0.013302,
    "sample_size": null
   },
   {
    "hero_id": 118,
-   "win_rate": 0.502411,
-   "pick_rate": 0.001956,
-   "ban_rate": 0.00165,
+   "win_rate": 0.506392,
+   "pick_rate": 0.002003,
+   "ban_rate": 0.001709,
    "sample_size": null
   },
   {
    "hero_id": 119,
-   "win_rate": 0.483576,
-   "pick_rate": 0.011821,
-   "ban_rate": 0.021131,
+   "win_rate": 0.483302,
+   "pick_rate": 0.011827,
+   "ban_rate": 0.021378,
    "sample_size": null
   },
   {
    "hero_id": 120,
-   "win_rate": 0.480006,
-   "pick_rate": 0.0066,
-   "ban_rate": 0.010873,
+   "win_rate": 0.479525,
+   "pick_rate": 0.006633,
+   "ban_rate": 0.011323,
    "sample_size": null
   },
   {
    "hero_id": 121,
-   "win_rate": 0.504907,
-   "pick_rate": 0.007704,
-   "ban_rate": 0.005322,
+   "win_rate": 0.504693,
+   "pick_rate": 0.007716,
+   "ban_rate": 0.005377,
    "sample_size": null
   },
   {
    "hero_id": 122,
-   "win_rate": 0.506697,
-   "pick_rate": 0.021398,
-   "ban_rate": 0.452413,
+   "win_rate": 0.506799,
+   "pick_rate": 0.021069,
+   "ban_rate": 0.455529,
    "sample_size": null
   },
   {
    "hero_id": 123,
-   "win_rate": 0.481915,
-   "pick_rate": 0.006405,
-   "ban_rate": 0.006651,
+   "win_rate": 0.481591,
+   "pick_rate": 0.006301,
+   "ban_rate": 0.006611,
    "sample_size": null
   },
   {
    "hero_id": 124,
-   "win_rate": 0.483209,
-   "pick_rate": 0.000553,
-   "ban_rate": 0.002136,
+   "win_rate": 0.482309,
+   "pick_rate": 0.000557,
+   "ban_rate": 0.002173,
    "sample_size": null
   },
   {
    "hero_id": 125,
-   "win_rate": 0.49691,
-   "pick_rate": 0.002788,
-   "ban_rate": 0.004481,
+   "win_rate": 0.497501,
+   "pick_rate": 0.002755,
+   "ban_rate": 0.004441,
    "sample_size": null
   },
   {
    "hero_id": 126,
-   "win_rate": 0.490763,
-   "pick_rate": 0.02079,
-   "ban_rate": 0.028273,
+   "win_rate": 0.490082,
+   "pick_rate": 0.021892,
+   "ban_rate": 0.030918,
    "sample_size": null
   },
   {
    "hero_id": 127,
-   "win_rate": 0.509479,
-   "pick_rate": 0.008135,
-   "ban_rate": 0.218772,
+   "win_rate": 0.509331,
+   "pick_rate": 0.008019,
+   "ban_rate": 0.209661,
    "sample_size": null
   },
   {
    "hero_id": 128,
-   "win_rate": 0.522006,
-   "pick_rate": 0.008568,
-   "ban_rate": 0.145893,
+   "win_rate": 0.522398,
+   "pick_rate": 0.008513,
+   "ban_rate": 0.146015,
    "sample_size": null
   },
   {
    "hero_id": 129,
-   "win_rate": 0.50073,
-   "pick_rate": 0.018201,
-   "ban_rate": 0.033648,
+   "win_rate": 0.500848,
+   "pick_rate": 0.018146,
+   "ban_rate": 0.03388,
    "sample_size": null
   },
   {
    "hero_id": 130,
-   "win_rate": 0.524002,
-   "pick_rate": 0.022519,
-   "ban_rate": 0.665975,
+   "win_rate": 0.523849,
+   "pick_rate": 0.02242,
+   "ban_rate": 0.666495,
    "sample_size": null
   },
   {
    "hero_id": 131,
-   "win_rate": 0.494916,
-   "pick_rate": 0.008588,
-   "ban_rate": 0.032768,
+   "win_rate": 0.495015,
+   "pick_rate": 0.008582,
+   "ban_rate": 0.033044,
    "sample_size": null
   },
   {
    "hero_id": 132,
-   "win_rate": 0.567115,
-   "pick_rate": 0.00346,
-   "ban_rate": 0.690909,
+   "win_rate": 0.566979,
+   "pick_rate": 0.003451,
+   "ban_rate": 0.689227,
    "sample_size": null
   },
   {
    "hero_id": 133,
-   "win_rate": 0.49612,
-   "pick_rate": 0.007588,
-   "ban_rate": 0.839408,
+   "win_rate": 0.496463,
+   "pick_rate": 0.007583,
+   "ban_rate": 0.838063,
    "sample_size": null
   }
  ]
