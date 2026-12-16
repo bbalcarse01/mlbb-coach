@@ -1,38 +1,40 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T13:48:44Z",
+ "generated_at": "2026-12-16T08:27:17Z",
  "source": "mobilelegends.com",
  "files": {
   "heroes.json": {
-   "sha256": "56c60796541a3d86c5b4c7b7ad76b54d36e3dc1a10079879ae75ea68b4d8276d",
-   "bytes": 50732
+   "sha256": "c8c362ad4ce94b75f2c1252e4256c9eef4731d16bbedeae607684c25b6555c3d",
+   "bytes": 51095
   },
   "stats_glory.json": {
-   "sha256": "214f7fdf6121b2d7656cfba47811353f8e24b3e7b29b7bed7af799b285ad1a3e",
-   "bytes": 16963
+   "sha256": "ee95a0b31122ba3a5164c48014c81de42f1dcd2aa300d7c8b4981d2b07b4da5d",
+   "bytes": 16958
   },
   "matchups.json": {
-   "sha256": "b9fea97f5d897f56fde9bb2a6c9522f91562338a5869a7802f4ba14f078707bc",
-   "bytes": 136480
+   "sha256": "8421c3cd17073de60b925558b091e1f9d5c820a4d3edb9ca741ecdd9b12d4ecc",
+   "bytes": 137203
   },
   "builds.json": {
    "sha256": "129889feb61df176daa45f392457c5f4da8d592e53dca6e9dc318856a0926340",
    "bytes": 531396
   },
   "role_pools.json": {
-   "sha256": "f809c34b97efc5a9e98db398e8c2d62a25e1569c9b7d763dc514263ffe0d80ef",
-   "bytes": 2956
+   "sha256": "6f43d8c9eb43b9cccc5a222f4a25c701b9e7b871a3a9f0bda449a9326c1b14fb",
+   "bytes": 2972
   },
   "synergy.json": {
-   "sha256": "59693a3936a4a077d281588638592f88eac09f081e9d03ca035ebaed77b706ab",
+   "sha256": "e2bd60a093496dece47483488200863304cf31a62cdf4f3466d942f4a2d48576",
    "bytes": 69845
   },
   "ranks.json": {
-   "sha256": "14a85831b3bfbc36e3885d0edb701066092d98c161f9db3931ada7a6e9103a98",
-   "bytes": 653203
+   "sha256": "8d0113f3d19af3c058f9163aa0b388b58ae74ff3d15d5b4276e58f4825416380",
+   "bytes": 652951
   }
  },
  "warnings": [
+  "1 heroes have no stats: [134]",
+  "1 heroes have no build: [134]",
   "3 hero builds are flagged stale by the source (older than current patch)"
  ]
 }
